@@ -1,0 +1,746 @@
+{
+  "ui": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "experiences": "Experiences",
+    "about": "About us",
+    "schools": "School trips",
+    "contact": "Contact",
+    "explore": "Explore experiences",
+    "allTours": "View all tours",
+    "viewTour": "Discover the tour",
+    "consult": "Enquire on WhatsApp",
+    "availability": "Check availability",
+    "perPerson": "per person",
+    "minimum": "Minimum 4 travellers",
+    "onRequest": "Enquire about pricing",
+    "search": "Search experiences",
+    "all": "All experiences",
+    "duration": "Duration",
+    "difficulty": "Difficulty",
+    "day": "1 day",
+    "twoDays": "2 days / 1 night",
+    "halfDay": "Half day",
+    "itinerary": "Your itinerary",
+    "includes": "Included",
+    "excludes": "Not included",
+    "bring": "What to bring",
+    "important": "Before you go",
+    "related": "Keep exploring",
+    "results": "experiences",
+    "empty": "No experiences match your filters.",
+    "clear": "Clear filters",
+    "allDurations": "All durations",
+    "allDifficulties": "All levels",
+    "easy": "Easy",
+    "moderate": "Easy to moderate",
+    "technical": "Highly demanding",
+    "photo": "Space reserved for original photography",
+    "menu": "Open menu",
+    "close": "Close",
+    "language": "Language",
+    "back": "Back",
+    "location": "Location",
+    "office": "Our office",
+    "email": "Email",
+    "phone": "Phone",
+    "map": "View location",
+    "social": "Follow us",
+    "formTitle": "Your next adventure",
+    "formDesc": "Tell us what you have in mind. The Waiky team will reply on WhatsApp.",
+    "name": "Name",
+    "country": "Country",
+    "date": "Preferred date",
+    "adults": "Adults",
+    "children": "Children",
+    "send": "Continue on WhatsApp",
+    "requestNote": "Availability and bookings are confirmed by our team.",
+    "optional": "Optional",
+    "copyright": "All rights reserved.",
+    "peru": "Arequipa, Peru",
+    "day1": "Day 1",
+    "day2": "Day 2",
+    "route": "Route",
+    "catalog": "Our collection",
+    "breadcrumbTour": "Tours",
+    "missing": "Page not found",
+    "error": "The page could not be loaded",
+    "retry": "Try again",
+    "contactSubject": "General enquiry",
+    "schoolsSubject": "Custom school trip",
+    "greeting": "Hello, I am interested in",
+    "messageEnd": "Please send me information about availability, prices and details. Thank you.",
+    "demanding": "Moderate to challenging",
+    "medium": "Moderate",
+    "altitude": "Altitude",
+    "gallery": "Gallery",
+    "video": "Video",
+    "pauseVideo": "Pause video",
+    "playVideo": "Play video"
+  },
+  "pages": {
+    "home": {
+      "title": "Waiky Adventours",
+      "description": "Mountain adventures and cultural journeys from Arequipa. Explore the Peruvian Andes with personalised travel experiences."
+    },
+    "destinations": {
+      "title": "Arequipa, your starting point",
+      "description": "Volcanoes, high-altitude landscapes and the stone that gives the White City its identity."
+    },
+    "experiences": {
+      "title": "Find your next adventure",
+      "description": "From Andean summits to the Chili River. Find the experience that speaks to you."
+    },
+    "about": {
+      "title": "We are Waiky Adventours",
+      "description": "A Peruvian company, a team passionate about the mountains and a personal approach to discovering our destinations."
+    },
+    "schools": {
+      "title": "A journey to share",
+      "description": "Graduation trips and educational experiences for schools, colleges and universities."
+    },
+    "contact": {
+      "title": "Let’s talk about your trip",
+      "description": "We are based in Arequipa. Tell us what you would like to experience and we will plan the next steps with you."
+    }
+  },
+  "categories": {
+    "montana": {
+      "name": "Trekking & mountains",
+      "title": "Among volcanoes and summits",
+      "description": "Ascents of Misti, Chachani and other mountains around Arequipa."
+    },
+    "aventura": {
+      "name": "Adventure",
+      "title": "A different side of Arequipa",
+      "description": "Rafting, mountain biking and rock climbing in Arequipa’s landscapes."
+    },
+    "cultura": {
+      "name": "Culture & nature",
+      "title": "Landscapes with stories to tell",
+      "description": "Discover the Sillar Route and Salinas Lagoon."
+    }
+  },
+  "tours": {
+    "misti-aguada-blanca": {
+      "name": "Misti · Aguada Blanca",
+      "description": "A high-mountain expedition to Misti volcano (5,825 m) via the North Route – Aguada Blanca, with a night at a high camp at around 4,700 m and a summit attempt before dawn.",
+      "itinerary": [
+        "Departure from Arequipa by 4x4 towards the North Route – Aguada Blanca. Gradual climb over volcanic terrain to the camp at around 4,700 m. Camp set-up, lunch, dinner and instructions for summit day.",
+        "Departure for the summit between 1:00 and 2:00 a.m., with breaks to suit the group’s pace. Time to take in the views, descent to the vehicle and return to Arequipa. Breakfast included."
+      ],
+      "includes": [
+        "Specialised high-altitude mountain guide",
+        "Private 4x4 transport to and from Arequipa",
+        "Technical and safety briefing before the expedition",
+        "Camping equipment: tents and sleeping mats",
+        "Cooking equipment",
+        "1 lunch, 1 dinner and 1 breakfast",
+        "Crampons, ice axe and safety rope when the route requires them",
+        "Emergency oxygen",
+        "First-aid kit",
+        "Communication equipment"
+      ],
+      "excludes": [
+        "Sleeping bag for high-mountain temperatures",
+        "Trekking poles",
+        "Backpack and personal equipment",
+        "Additional food, drinks and snacks",
+        "Rental of personal equipment not listed as included",
+        "Personal expenses"
+      ],
+      "bring": [
+        "60–70 L mountain backpack",
+        "Sleeping bag suited to the expected temperatures",
+        "Enough water for the whole trip",
+        "Mountain boots with good ankle support",
+        "Thermal layers and a warm jacket",
+        "Waterproof or windproof jacket",
+        "Gloves and a warm hat",
+        "Sunscreen and UV-protection sunglasses",
+        "Headlamp with spare batteries",
+        "Trekking poles",
+        "Energy snacks: chocolate, nuts and bars",
+        "Personal medication",
+        "Toilet paper and personal hygiene items"
+      ],
+      "note": "Good physical fitness and proper acclimatisation are required. Reaching the summit is not guaranteed: the guide may change or stop the ascent for safety reasons. Waiky Adventours rents selected mountain equipment at its Arequipa office, subject to availability."
+    },
+    "misti-full-day": {
+      "name": "Misti · Full Day",
+      "description": "A night-time ascent of Misti volcano (5,825 m), Arequipa’s natural landmark, leaving the evening before, with 4x4 transfer and a specialised high-altitude guide.",
+      "itinerary": [
+        "Pick-up at 10:00 p.m. the evening before from your hotel or agreed meeting point. 4x4 transfer along the North – Aguada Blanca route to around 4,300 m.",
+        "Equipment check and safety instructions. Steady night-time climb over volcanic terrain, with breaks to rest and hydrate.",
+        "After 6 to 7 hours of hiking, the summit of Misti, with views over Arequipa and the Chachani and Pichu Pichu volcanoes.",
+        "Descent of 4 to 5 hours along the same route and return to Arequipa by 4x4."
+      ],
+      "includes": [
+        "Specialised high-altitude mountain guide",
+        "Private 4x4 transport to and from Arequipa",
+        "Mountain clothing: ski jacket, trousers and gloves",
+        "Technical safety equipment according to route conditions",
+        "Emergency oxygen",
+        "First-aid kit",
+        "Communication equipment"
+      ],
+      "excludes": [
+        "Food and drinks during the expedition",
+        "Mountain footwear",
+        "Backpack and personal equipment",
+        "Headlamp and batteries",
+        "Trekking poles",
+        "Personal expenses"
+      ],
+      "bring": [
+        "Mountain backpack of at least 30 L",
+        "At least 3 L of water per person",
+        "Electrolyte drinks or rehydration salts",
+        "Energy snacks: chocolate, nuts and bars",
+        "Trekking footwear with a good sole and grip",
+        "Headlamp with spare batteries",
+        "Trekking poles",
+        "Waterproof or windproof jacket",
+        "Thermal layers and a warm jacket",
+        "Gloves and a warm hat",
+        "Sunscreen and UV-protection sunglasses",
+        "Toilet paper and personal hygiene items",
+        "Personal medication"
+      ],
+      "note": "Departure at 10:00 p.m. the evening before for a night-time ascent, with temperatures of around -10 °C to -12 °C on the upper slopes. Good physical fitness and proper acclimatisation are required. Reaching the summit is not guaranteed: the guide may change or stop the ascent for safety reasons."
+    },
+    "misti-chiguata": {
+      "name": "Misti · Sur Chiguata",
+      "description": "Climb Misti volcano to discover Arequipa’s landscapes and its crater, with a specialist guide and a night at camp.",
+      "itinerary": [
+        "Transfer via Chiguata to Pampas del Misti. A 5–6-hour walk to camp. Bring your own lunch and snack. Dinner and overnight in tents.",
+        "Breakfast and a 5–6-hour ascent. Optional crater visit. Descend to camp, return to the vehicle and travel back to Arequipa."
+      ],
+      "includes": [
+        "Specialist high-mountain guide",
+        "Private 4x4 transport",
+        "Pre-departure briefing",
+        "Oxygen in the vehicle and first-aid kit",
+        "Communication equipment",
+        "Tents, sleeping mats and cooking equipment",
+        "1 dinner and 1 breakfast"
+      ],
+      "excludes": ["Sleeping bag", "Trekking poles", "Additional expenses"],
+      "bring": [
+        "Backpack of at least 70 L",
+        "At least 5 L of water",
+        "Sleeping bag and trekking boots",
+        "Torch, sunscreen and sunglasses",
+        "Waterproof clothing and personal medication"
+      ],
+      "note": ""
+    },
+    "chachani-1-dia": {
+      "name": "Chachani · 1 day",
+      "description": "A one-day ascent of Nevado Chachani (6,075 m), a way to reach a summit above 6,000 metres with 4x4 access and a specialised guide.",
+      "itinerary": [
+        "Pick-up from your hotel or agreed meeting point and 4x4 transfer along mountain roads to around 5,000 m.",
+        "Equipment check and safety instructions. Steady climb over sandy and rocky terrain, with possible snow or ice sections depending on the season.",
+        "After 5 to 6 hours of hiking, the summit of Chachani, with views of the volcanoes and mountains around Arequipa.",
+        "Descent of 3 to 4 hours along the same route and return to Arequipa by 4x4."
+      ],
+      "includes": [
+        "Specialised high-altitude mountain guide",
+        "Private 4x4 transport to and from Arequipa",
+        "Mountain clothing: ski jacket, trousers and gloves",
+        "Crampons, ice axe and safety rope when the route requires them",
+        "Emergency oxygen",
+        "First-aid kit",
+        "Communication equipment"
+      ],
+      "excludes": [
+        "Food and drinks during the expedition",
+        "Mountain footwear",
+        "Backpack and personal equipment",
+        "Headlamp and batteries",
+        "Trekking poles",
+        "Personal expenses"
+      ],
+      "bring": [
+        "Mountain backpack of at least 30 L",
+        "At least 3 L of water per person",
+        "Electrolyte drinks or rehydration salts",
+        "Energy snacks: chocolate, nuts and bars",
+        "Trekking footwear with a good sole and grip",
+        "Headlamp with spare batteries",
+        "Trekking poles",
+        "Waterproof or windproof jacket",
+        "Thermal layers and a warm jacket",
+        "Gloves and a warm hat",
+        "Sunscreen and UV-protection sunglasses",
+        "Toilet paper and personal hygiene items",
+        "Personal medication"
+      ],
+      "note": "Good physical fitness and proper acclimatisation are required. Reaching the summit is not guaranteed: the guide may change or stop the ascent for safety reasons."
+    },
+    "chachani-2-dias": {
+      "name": "Chachani · 2 days",
+      "description": "A two-day expedition to one of the most accessible 6,000-metre peaks in southern Peru, via the standard route and with a night at Campo Inca, at around 5,170 m.",
+      "itinerary": [
+        "Pick-up at 8:00 a.m. and a 4x4 transfer of about 3 hours to the approach area at around 5,000 m. Hike of about 2 hours to Campo Inca (5,170 m). Camp, lunch, dinner and the guide’s instructions.",
+        "Departure at around 3:00 a.m. and a 5 to 6-hour climb to the summit at 6,075 m. Descent to camp, meeting with the vehicle and a return drive of about 2.5 hours to Arequipa. Breakfast included."
+      ],
+      "includes": [
+        "Specialised high-altitude mountain guide",
+        "Private 4x4 transport to and from Arequipa",
+        "Technical and safety briefing before the expedition",
+        "Camping equipment: tents and sleeping mats",
+        "Cooking equipment",
+        "1 lunch, 1 dinner and 1 breakfast",
+        "Crampons, ice axe and safety rope when the route requires them",
+        "Emergency oxygen",
+        "First-aid kit",
+        "Communication equipment"
+      ],
+      "excludes": [
+        "Sleeping bag for high-mountain temperatures",
+        "Trekking poles",
+        "Backpack and personal equipment",
+        "Additional food, drinks and snacks",
+        "Rental of personal equipment not listed as included",
+        "Personal expenses"
+      ],
+      "bring": [
+        "60–70 L mountain backpack",
+        "Sleeping bag suited to the expected temperatures",
+        "At least 4 L of water per person",
+        "Mountain boots with good ankle support",
+        "Thermal layers and a warm jacket",
+        "Waterproof or windproof jacket",
+        "Gloves and a warm hat",
+        "Sunscreen and UV-protection sunglasses",
+        "Headlamp with spare batteries",
+        "Trekking poles",
+        "Energy snacks: chocolate, nuts and bars",
+        "Personal medication",
+        "Toilet paper and personal hygiene items"
+      ],
+      "note": "Good physical fitness and proper acclimatisation are required. Reaching the summit is not guaranteed: the guide may change or stop the ascent for safety reasons. Waiky Adventours rents selected mountain equipment at its Arequipa office, subject to availability."
+    },
+    "pichu-pichu-coronado": {
+      "name": "Pichu Pichu · Coronado",
+      "description": "A one-day ascent of Nevado Coronado (5,664 m), in the Salinas y Aguada Blanca National Reserve area, with the remains of an Inca platform and a visit to Laguna Salinas.",
+      "itinerary": [
+        "Pick-up from your accommodation and 4x4 transfer towards the Salinas y Aguada Blanca National Reserve, to the start of the hike.",
+        "Climb of about 7 hours over mountain terrain, with views of the volcanic range and the remains of an ancient Inca platform.",
+        "Summit of Coronado, with a panorama of the Misti, Chachani, Pichu Pichu, Ampato and Hualca Hualca volcanoes.",
+        "Descent of about 3 hours, visit to Laguna Salinas (4,300 m) and return to Arequipa."
+      ],
+      "includes": [
+        "Specialised high-altitude mountain guide",
+        "Private 4x4 transport to and from Arequipa"
+      ],
+      "excludes": [
+        "Food and drinks during the expedition",
+        "Mountain footwear",
+        "Backpack and personal equipment",
+        "Headlamp and batteries",
+        "Trekking poles",
+        "Personal expenses"
+      ],
+      "bring": [
+        "Mountain backpack of at least 40 L",
+        "At least 3 L of water per person",
+        "Electrolyte drinks or rehydration salts",
+        "Energy snacks: chocolate, nuts and bars",
+        "Trekking footwear with a good sole and grip",
+        "Trekking poles",
+        "Waterproof or windproof jacket",
+        "Headlamp with spare batteries",
+        "Thermal layers and a warm jacket",
+        "Gloves and a warm hat",
+        "Sunscreen and UV-protection sunglasses",
+        "Toilet paper and personal hygiene items",
+        "Personal medication"
+      ],
+      "note": "Good physical fitness and proper acclimatisation are required. Reaching the summit is not guaranteed: the guide may change or stop the ascent for safety reasons. Flamingo sightings at Laguna Salinas depend on the season and are not guaranteed."
+    },
+    "pichu-pichu-simbral": {
+      "name": "Pichu Pichu · Simbral Summit",
+      "description": "A day of mountain and nature: Laguna de Salinas and its high-Andean wildlife, the ascent to Simbral Summit in the Pichu Pichu massif, and the traditional district of Chiguata.",
+      "itinerary": [
+        "Pick-up from your accommodation and departure by 4x4 towards Pichu Pichu and the Salinas y Aguada Blanca National Reserve.",
+        "Laguna de Salinas (4,300 m): high-Andean landscapes, birdwatching and the traditional activities of local communities.",
+        "Transfer to the trailhead and ascent to Simbral Summit, with views of the volcanic surroundings.",
+        "Return with a stop in Chiguata, among farming terraces, countryside and traditional architecture, and arrival in Arequipa."
+      ],
+      "includes": [
+        "Specialised high-altitude mountain guide",
+        "Private 4x4 transport to and from Arequipa",
+        "Box lunch",
+        "Emergency oxygen",
+        "First-aid kit",
+        "Communication equipment"
+      ],
+      "excludes": [
+        "Trekking poles",
+        "Additional food, drinks and snacks",
+        "Personal medication",
+        "Personal expenses"
+      ],
+      "bring": [
+        "Small trekking backpack",
+        "2 L of water per person",
+        "Trekking footwear with a good sole and grip",
+        "Waterproof or windproof jacket",
+        "Gloves and a warm hat",
+        "Sunscreen and UV-protection sunglasses",
+        "Trekking poles",
+        "Energy snacks: chocolate, nuts and bars",
+        "Toilet paper and personal hygiene items",
+        "Personal medication",
+        "Rain poncho during the rainy season (December to April)"
+      ],
+      "note": "Good prior acclimatisation is required. Wildlife sightings depend on the season, and the ascent is subject to the weather, route conditions and the guide’s assessment."
+    },
+    "pichu-pichu-monte-blanco": {
+      "name": "Pichu Pichu · Monte Blanco",
+      "description": "A one-day ascent of the Monte Blanco summit (5,550 m), in the Pichu Pichu massif, with a pre-dawn start, 4x4 transfer and views over the Salinas y Aguada Blanca National Reserve.",
+      "itinerary": [
+        "Pick-up at 2:00 a.m. from your hotel or agreed meeting point. 4x4 transfer along mountain tracks to the foot of Pichu Pichu, at around 4,500 m.",
+        "Equipment check and safety instructions. Steady climb over volcanic terrain of ash, loose earth and rock, with breaks to rest and hydrate.",
+        "After 5 to 6 hours of hiking, the Monte Blanco summit, with views of the Misti, Chachani and Ubinas volcanoes and the high-Andean landscapes of the reserve.",
+        "Descent of 2 to 3 hours along the same route and return to Arequipa by 4x4."
+      ],
+      "includes": [
+        "Specialised high-altitude mountain guide",
+        "Private 4x4 transport to and from Arequipa",
+        "Mountain clothing: ski jacket, trousers and gloves",
+        "Technical safety equipment according to route conditions",
+        "Emergency oxygen",
+        "First-aid kit",
+        "Communication equipment"
+      ],
+      "excludes": [
+        "Food and drinks during the expedition",
+        "Mountain footwear",
+        "Backpack and personal equipment",
+        "Headlamp and batteries",
+        "Trekking poles",
+        "Personal expenses"
+      ],
+      "bring": [
+        "Mountain backpack of at least 25 to 30 L",
+        "At least 3 L of water per person",
+        "Electrolyte drinks or rehydration salts",
+        "Energy snacks: chocolate, nuts and bars",
+        "Trekking footwear with a good sole and grip",
+        "Headlamp with spare batteries",
+        "Trekking poles",
+        "Waterproof or windproof jacket",
+        "Thermal layers and a warm jacket",
+        "Gloves and a warm hat",
+        "Sunscreen and UV-protection sunglasses",
+        "Toilet paper and personal hygiene items",
+        "Personal medication"
+      ],
+      "note": "Departure at 2:00 a.m. for a pre-dawn ascent in very low temperatures. Good physical fitness and proper acclimatisation are required. Reaching the summit is not guaranteed: the guide may change or stop the ascent for safety reasons."
+    },
+    "coropuna": {
+      "name": "Nevado Coropuna",
+      "description": "A high-mountain expedition to Nevado Coropuna (6,425 m), one of the great challenges of southern Peru, intended for mountaineers with previous high-altitude experience.",
+      "itinerary": [
+        "Pick-up at around 2:00 a.m. and 4x4 journey to the access area. Approach on foot to the high camp, tent set-up and the guide’s instructions for summit day.",
+        "Pre-dawn start and a 6 to 8-hour climb over high-mountain terrain, with snow or glacier depending on conditions. Descent to camp and return to Arequipa by vehicle."
+      ],
+      "includes": [
+        "Specialised high-altitude mountain guide",
+        "Private 4x4 transport to and from Arequipa",
+        "Technical and safety briefing before the expedition",
+        "Camping equipment: tents and sleeping mats",
+        "Cooking equipment",
+        "1 lunch, 1 dinner and 1 breakfast",
+        "Crampons, ice axe and safety rope when the route requires them",
+        "Emergency oxygen",
+        "First-aid kit",
+        "Communication equipment"
+      ],
+      "excludes": [
+        "Sleeping bag for high-mountain temperatures",
+        "Trekking poles",
+        "Backpack and personal equipment",
+        "Additional food, drinks and snacks",
+        "Rental of personal equipment not listed as included",
+        "Personal expenses"
+      ],
+      "bring": [
+        "60–70 L mountain backpack",
+        "Sleeping bag suited to the expected temperatures",
+        "Enough water for the whole trip",
+        "Mountain boots with good ankle support",
+        "Thermal layers and a warm jacket",
+        "Waterproof or windproof jacket",
+        "Gloves and a warm hat",
+        "Sunscreen and UV-protection sunglasses",
+        "Headlamp with spare batteries",
+        "Trekking poles",
+        "Energy snacks: chocolate, nuts and bars",
+        "Personal medication",
+        "Toilet paper and personal hygiene items"
+      ],
+      "note": "This expedition is not recommended for beginners without high-mountain experience. Good physical fitness and proper acclimatisation are required. Reaching the summit is not guaranteed: the guide may change or stop the ascent for safety reasons. Waiky Adventours rents selected mountain equipment at its Arequipa office, subject to availability."
+    },
+    "ampato": {
+      "name": "Nevado Ampato",
+      "description": "A two-day expedition to Nevado Ampato (6,318 m), one of the most iconic mountains in southern Peru, with a gradual approach to the high camps.",
+      "itinerary": [
+        "Pick-up at 5:00 a.m. and 4x4 journey to Sallalli. Approach of about 5 hours to Base Camp (4,700 m) and about 4 more hours to Camp 1 (5,400 m), where the night is spent. Lunch and dinner.",
+        "Pre-dawn start and a climb of about 6 hours to the summit at 6,318 m. Descent to Camp 1 and on to the meeting point with the vehicle, then return to Arequipa. Breakfast included."
+      ],
+      "includes": [
+        "Specialised high-altitude mountain guide",
+        "Private 4x4 transport to and from Arequipa",
+        "Technical and safety briefing before the expedition",
+        "Camping equipment: tents and sleeping mats",
+        "Cooking equipment",
+        "1 lunch, 1 dinner and 1 breakfast",
+        "Crampons, ice axe and safety rope when the route requires them",
+        "Emergency oxygen",
+        "First-aid kit",
+        "Communication equipment"
+      ],
+      "excludes": [
+        "Sleeping bag for high-mountain temperatures",
+        "Trekking poles",
+        "Additional food, drinks and snacks",
+        "Rental of personal equipment not listed as included",
+        "Personal expenses"
+      ],
+      "bring": [
+        "60–70 L mountain backpack",
+        "Sleeping bag suited to the expected temperatures",
+        "At least 4 L of water per person",
+        "Mountain boots with good ankle support",
+        "Thermal layers and a warm jacket",
+        "Waterproof or windproof jacket",
+        "Gloves and a warm hat",
+        "Sunscreen and UV-protection sunglasses",
+        "Headlamp with spare batteries",
+        "Trekking poles",
+        "Energy snacks: chocolate, nuts and bars",
+        "Personal medication",
+        "Toilet paper and personal hygiene items",
+        "Rain poncho during the rainy season (December to April)"
+      ],
+      "note": "Good physical fitness and proper acclimatisation are required. Reaching the summit is not guaranteed: the guide may change or stop the ascent for safety reasons. Visiting archaeological sites linked to the Lady of Ampato depends on the authorised route and prior coordination. Waiky Adventours rents selected mountain equipment at its Arequipa office, subject to availability."
+    },
+    "hualca-hualca": {
+      "name": "Hualca Hualca",
+      "description": "A high-mountain expedition to Nevado Hualca Hualca (6,025 m), by the Colca Valley, part of the volcanic complex it forms with Ampato and Sabancaya.",
+      "itinerary": [
+        "Pick-up at around 2:00 a.m. and 4x4 journey to the Pinchollo geysers. Hike over volcanic terrain to the high camp at around 5,200 m. Tent set-up and the guide’s technical instructions.",
+        "Departure between 1:30 and 2:00 a.m. and a climb of about 6 hours over loose scree slopes and ridge sections. Descent to camp, meeting with the vehicle and return to Arequipa."
+      ],
+      "includes": [
+        "Specialised high-altitude mountain guide",
+        "Private 4x4 transport to and from Arequipa",
+        "Camping equipment: tents and sleeping mats",
+        "Cooking equipment",
+        "Meals for both days, as set out in the confirmed programme",
+        "Technical and safety briefing before the expedition",
+        "First-aid kit",
+        "Communication equipment"
+      ],
+      "excludes": [
+        "Sleeping bag for high-mountain temperatures",
+        "Backpack and personal equipment",
+        "Trekking poles",
+        "High-mountain boots, gaiters and personal technical equipment (crampons, ice axe, helmet, harness)",
+        "Additional food, drinks and snacks",
+        "Rental of personal equipment not listed as included",
+        "Personal expenses",
+        "Entrance or tourist fees, where applicable"
+      ],
+      "bring": [
+        "60–70 L mountain backpack",
+        "Sleeping bag suited to the expected temperatures",
+        "Enough water for the whole trip",
+        "Mountain boots with good ankle support",
+        "Thermal layers and a warm jacket",
+        "Waterproof or windproof jacket",
+        "Gloves and a warm hat",
+        "Sunscreen and UV-protection sunglasses",
+        "Headlamp with spare batteries",
+        "Trekking poles",
+        "Gaiters",
+        "Energy snacks: chocolate, nuts and bars",
+        "Personal medication",
+        "Toilet paper and personal hygiene items"
+      ],
+      "note": "For mountaineers in good physical condition with previous high-altitude hiking experience. Good physical fitness and proper acclimatisation are required. Reaching the summit is not guaranteed: the guide may change or stop the ascent for safety reasons. Waiky Adventours rents selected mountain equipment at its Arequipa office, subject to availability."
+    },
+    "mismi": {
+      "name": "Nevado Mismi",
+      "description": "A day trip to the Chila range to see the Carhuasanta headwaters, by Nevado Mismi, considered part of the most remote sources of the Amazon River.",
+      "itinerary": [
+        "Pick-up at around 3:00 a.m. and drive towards the Colca Valley, with a short stop in Chivay.",
+        "Onward by 4x4 through Tuti and Ran Ran to the Carhuasanta access area, at around 5,160 m.",
+        "Exploratory walk of 30 minutes to 2 hours to the headwaters and the expeditions’ commemorative plaques.",
+        "Return to Chivay, with a lunch stop at each traveller’s own expense, and arrival in Arequipa in the afternoon or evening."
+      ],
+      "includes": [
+        "Specialised guide",
+        "Private 4x4 transport to and from Arequipa",
+        "Communication equipment",
+        "First-aid kit",
+        "Emergency oxygen"
+      ],
+      "excludes": [
+        "Food and drinks during the expedition",
+        "Breakfast and lunch",
+        "Trekking poles",
+        "Backpack and personal equipment",
+        "Personal expenses",
+        "Tips"
+      ],
+      "bring": [
+        "Small 15–20 L backpack",
+        "Enough water for the whole trip",
+        "Electrolyte drinks or rehydration salts",
+        "Energy snacks: chocolate, nuts and bars",
+        "Trekking footwear with a good sole and grip",
+        "Waterproof or windproof jacket",
+        "Thermal layers and a warm jacket",
+        "Gloves and a warm hat",
+        "Sunscreen and UV-protection sunglasses",
+        "Toilet paper and personal hygiene items",
+        "Personal medication"
+      ],
+      "note": "A sightseeing and nature visit to the Carhuasanta headwaters: it does not include the ascent to the summit of Mismi (5,597 m). Prior acclimatisation is required; access depends on road and weather conditions."
+    },
+    "ruta-del-sillar": {
+      "name": "Sillar Route",
+      "description": "Discover the volcanic stone that defines Arequipa and the work of its master stonecutters in the quarries and Culebrillas ravine.",
+      "itinerary": [
+        "Visit the quarry and see a demonstration by the master stonecutters.",
+        "Walk for around 20 minutes in Culebrillas, with petroglyphs and apacheta stone piles. Return to the city."
+      ],
+      "includes": [],
+      "excludes": ["Entrance fees and additional expenses"],
+      "bring": [
+        "Comfortable walking clothes",
+        "Water and a small backpack",
+        "Sunscreen and sunglasses",
+        "Insect repellent"
+      ],
+      "note": ""
+    },
+    "laguna-de-salinas": {
+      "name": "Salinas Lagoon",
+      "description": "A high-altitude salt lake among mountains and volcanoes. The available route includes Chiguata viewpoints and landscapes of yareta, tola and queñua trees.",
+      "itinerary": [],
+      "includes": [],
+      "excludes": [],
+      "bring": [],
+      "note": ""
+    },
+    "rafting-rio-chili": {
+      "name": "Rafting · Chili River",
+      "description": "An adventure in the Chilina Valley near Arequipa: 6 km on the river and approximately 1 hour and 15 minutes on the water.",
+      "itinerary": [
+        "Pickup at the agreed meeting point and equipment preparation.",
+        "Transfer to the river and a safety briefing before paddling.",
+        "River run, change of clothes and return to the pickup point."
+      ],
+      "includes": [
+        "Rafting guide and safety kayaker",
+        "Personal river equipment",
+        "Transport from Cercado, Yanahuara or Cayma",
+        "Snacks"
+      ],
+      "excludes": [],
+      "bring": [
+        "Comfortable walking clothes",
+        "Water and a small backpack",
+        "Sunscreen and sunglasses",
+        "Towel, sandals and swimwear or a change of clothes"
+      ],
+      "note": "Daily departures: 08:00, 11:00 and 14:00. Photos, videos and drone footage are optional and arranged during the tour."
+    },
+    "bike-trail": {
+      "name": "Bike Trail · Pichu Pichu",
+      "description": "A mountain-bike descent from the slopes of Pichu Pichu, from 4,300 to 2,300 m, over sand and rock with views of Arequipa’s landscapes.",
+      "itinerary": [
+        "Transfer to the slopes of Pichu Pichu via Chiguata.",
+        "Start on sand and small stones. After the first 10 km, the route continues over larger rocks.",
+        "Descend along circuits from the base of the mountain."
+      ],
+      "includes": [
+        "Tour transport",
+        "Mountain bike with front suspension",
+        "Helmet, gloves, knee and elbow pads",
+        "Tool kit",
+        "Spanish- or English-speaking guide"
+      ],
+      "excludes": [],
+      "bring": [
+        "Comfortable walking clothes",
+        "Water and a small backpack",
+        "Sunscreen and sunglasses",
+        "Windbreaker, long trousers and snacks"
+      ],
+      "note": ""
+    },
+    "escalada-en-roca": {
+      "name": "Rock climbing · Chilina Valley",
+      "description": "Sport climbing beside the Chili River in the Charcani sector. Walls from 10 to 25 m and an introduction to the activity with an instructor.",
+      "itinerary": [
+        "Hotel pickup and departure for Chilina Valley at 10:00.",
+        "Introduction and training in Charcani. Activity from 10:30 to 13:30.",
+        "Return to central Arequipa around 14:00."
+      ],
+      "includes": [
+        "Hotel pickup",
+        "Groups of up to 4 people",
+        "Spanish- or English-speaking instructor",
+        "Harness, helmet, shoes and chalk",
+        "Snack"
+      ],
+      "excludes": [],
+      "bring": [
+        "Comfortable walking clothes",
+        "Water and a small backpack",
+        "Sunscreen and sunglasses",
+        "Insect repellent and long sportswear"
+      ],
+      "note": ""
+    }
+  },
+  "content": {
+    "heroEyebrow": "PERUVIAN ANDES · AREQUIPA",
+    "heroDesc": "The mountain, the river, the trail.\nYour next experience starts here.",
+    "featuredTitle": "Experiences that stay with you",
+    "featuredEyebrow": "FIND YOUR PATH",
+    "featuredDesc": "A selection of journeys to see Arequipa from a new perspective.",
+    "categoryTitle": "No two paths are the same.",
+    "destinationTitle": "Arequipa.\nMore than the White City.",
+    "destinationDesc": "Between volcanoes, sillar quarries and high-altitude landscapes, Arequipa brings adventure, culture and nature together.",
+    "discoverArequipa": "Discover Arequipa",
+    "localEyebrow": "FROM AREQUIPA, WITH WAIKY",
+    "localTitle": "We know the way.\nLet’s share the journey.",
+    "aboutBody": "We are a Peruvian company based in Arequipa. We began with conventional tourism and expanded into adventure and specialist travel. Our team provides personalised service, with guides specialising in high mountains and a range of adventure activities.",
+    "localRoutes": "Off-the-beaten-track routes",
+    "personal": "Personalised service",
+    "guides": "Specialist guides",
+    "ctaTitle": "Where will your\nnext adventure take you?",
+    "ctaDesc": "Let’s talk about your trip. We will help you take the next step.",
+    "mission": "Our mission",
+    "missionBody": "Provide specialist advice tailored to each traveller’s needs and expectations, with support before, during and after the journey.",
+    "vision": "Our vision",
+    "visionBody": "Grow as a regional reference for adventure tourism, embracing technology and environmentally considerate, sustainable practices.",
+    "schoolBody": "We organise and advise on graduation trips for schools, colleges and universities. We plan cultural and recreational journeys that encourage friendship and ecological, historical and cultural awareness.",
+    "schoolPlanning": "A proposal tailored to you",
+    "schoolPlanningBody": "Choose your destination and dates. Our team will advise you on planning and booking a personalised programme.",
+    "schoolSupport": "Support with preparations",
+    "schoolSupportBody": "Programmes in Peru may include transfers from the school to the airport or bus station, filming and guidance on travel documents and notarised permissions. Services are agreed in each proposal.",
+    "schoolAdvance": "Plan ahead",
+    "schoolAdvanceBody": "We recommend booking at least 6 months ahead due to high demand during school holidays.",
+    "footerDesc": "Mountains, adventure and culture.\nFrom Arequipa, Peru.",
+    "mountainNote": "Check preparation requirements and programme conditions with our team before booking."
+  }
+}

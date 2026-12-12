@@ -1,0 +1,746 @@
+{
+  "ui": {
+    "home": "Inicio",
+    "destinations": "Destinos",
+    "experiences": "Experiencias",
+    "about": "Nosotros",
+    "schools": "Viajes escolares",
+    "contact": "Contacto",
+    "explore": "Explorar experiencias",
+    "allTours": "Ver todos los tours",
+    "viewTour": "Descubrir el tour",
+    "consult": "Consultar por WhatsApp",
+    "availability": "Consultar disponibilidad",
+    "perPerson": "por persona",
+    "minimum": "Mínimo 4 viajeros",
+    "onRequest": "Consultar precio",
+    "search": "Buscar una experiencia",
+    "all": "Todas las experiencias",
+    "duration": "Duración",
+    "difficulty": "Dificultad",
+    "day": "1 día",
+    "twoDays": "2 días / 1 noche",
+    "halfDay": "Medio día",
+    "itinerary": "El recorrido",
+    "includes": "Qué incluye",
+    "excludes": "No incluye",
+    "bring": "Qué llevar",
+    "important": "Antes de salir",
+    "related": "Sigue explorando",
+    "results": "experiencias",
+    "empty": "No encontramos experiencias con esos filtros.",
+    "clear": "Limpiar filtros",
+    "allDurations": "Todas las duraciones",
+    "allDifficulties": "Todos los niveles",
+    "easy": "Fácil",
+    "moderate": "Fácil a moderada",
+    "technical": "Alta exigencia",
+    "photo": "Espacio reservado para fotografía original",
+    "menu": "Abrir menú",
+    "close": "Cerrar",
+    "language": "Idioma",
+    "back": "Volver",
+    "location": "Ubicación",
+    "office": "Nuestra oficina",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "map": "Ver ubicación",
+    "social": "Síguenos",
+    "formTitle": "Tu próxima aventura",
+    "formDesc": "Cuéntanos qué tienes en mente. El equipo de Waiky te responderá por WhatsApp.",
+    "name": "Nombre",
+    "country": "País",
+    "date": "Fecha tentativa",
+    "adults": "Adultos",
+    "children": "Niños",
+    "send": "Continuar en WhatsApp",
+    "requestNote": "La disponibilidad y la reserva se confirman con nuestro equipo.",
+    "optional": "Opcional",
+    "copyright": "Todos los derechos reservados.",
+    "peru": "Arequipa, Perú",
+    "day1": "Día 1",
+    "day2": "Día 2",
+    "route": "Ruta",
+    "catalog": "Nuestro catálogo",
+    "breadcrumbTour": "Tours",
+    "missing": "Página no encontrada",
+    "error": "No se pudo cargar la página",
+    "retry": "Volver a intentar",
+    "contactSubject": "Consulta general",
+    "schoolsSubject": "Viaje escolar personalizado",
+    "greeting": "Hola, estoy interesado en",
+    "messageEnd": "Me gustaría recibir información sobre disponibilidad, precios y detalles. Gracias.",
+    "demanding": "Moderada a exigente",
+    "medium": "Moderada",
+    "altitude": "Altitud",
+    "gallery": "Galería",
+    "video": "Video",
+    "pauseVideo": "Pausar video",
+    "playVideo": "Reproducir video"
+  },
+  "pages": {
+    "home": {
+      "title": "Waiky Adventours",
+      "description": "Aventura, montaña y cultura desde Arequipa. Explora los Andes peruanos con experiencias y atención personalizada."
+    },
+    "destinations": {
+      "title": "Arequipa, punto de partida",
+      "description": "Volcanes, paisajes altoandinos y la piedra que da identidad a la Ciudad Blanca."
+    },
+    "experiences": {
+      "title": "Encuentra tu próxima aventura",
+      "description": "De las cumbres andinas al río Chili. Elige la experiencia que va contigo."
+    },
+    "about": {
+      "title": "Somos Waiky Adventours",
+      "description": "Una empresa peruana, un equipo apasionado por la montaña y una forma cercana de descubrir nuestros destinos."
+    },
+    "schools": {
+      "title": "Un viaje que se comparte",
+      "description": "Viajes de promoción y experiencias educativas para colegios, institutos y universidades."
+    },
+    "contact": {
+      "title": "Hablemos de tu viaje",
+      "description": "Estamos en Arequipa. Cuéntanos qué experiencia quieres vivir y organizamos los siguientes pasos contigo."
+    }
+  },
+  "categories": {
+    "montana": {
+      "name": "Trekking y montaña",
+      "title": "Entre volcanes y cumbres",
+      "description": "Ascensiones al Misti, Chachani y otras montañas de Arequipa."
+    },
+    "aventura": {
+      "name": "Aventura",
+      "title": "Otra forma de sentir Arequipa",
+      "description": "Rafting, bicicleta y escalada en los paisajes de Arequipa."
+    },
+    "cultura": {
+      "name": "Cultura y naturaleza",
+      "title": "El paisaje también cuenta historias",
+      "description": "Descubre la Ruta del Sillar y la Laguna de Salinas."
+    }
+  },
+  "tours": {
+    "misti-aguada-blanca": {
+      "name": "Misti · Aguada Blanca",
+      "description": "Una expedición de alta montaña al volcán Misti (5,825 m) por la Ruta Norte – Aguada Blanca, con una noche en campamento de altura a unos 4,700 m e intento de cumbre de madrugada.",
+      "itinerary": [
+        "Salida de Arequipa en 4x4 hacia la Ruta Norte – Aguada Blanca. Ascenso progresivo por terreno volcánico hasta el campamento, a unos 4,700 m. Instalación del campamento, almuerzo, cena e indicaciones para la jornada de cumbre.",
+        "Salida entre la 1:00 y las 2:00 a. m. hacia la cumbre, con pausas según el ritmo del grupo. Tiempo para contemplar el paisaje, descenso hasta el vehículo y retorno a Arequipa. Incluye desayuno."
+      ],
+      "includes": [
+        "Guía especializado en alta montaña",
+        "Transporte privado 4x4 de ida y retorno desde Arequipa",
+        "Briefing técnico y de seguridad previo a la expedición",
+        "Equipo de campamento: carpas y colchonetas",
+        "Equipo de cocina",
+        "1 almuerzo, 1 cena y 1 desayuno",
+        "Crampones, piolet y cuerda de seguridad cuando la ruta lo requiera",
+        "Oxígeno de emergencia",
+        "Botiquín de primeros auxilios",
+        "Equipo de comunicación"
+      ],
+      "excludes": [
+        "Bolsa de dormir para temperaturas de alta montaña",
+        "Bastones de trekking",
+        "Mochila y equipo personal",
+        "Alimentos, bebidas y snacks adicionales",
+        "Alquiler de equipo personal no incluido",
+        "Gastos personales"
+      ],
+      "bring": [
+        "Mochila de montaña de 60 a 70 L",
+        "Bolsa de dormir adecuada para las temperaturas previstas",
+        "Agua suficiente para toda la salida",
+        "Botas de montaña con buena sujeción",
+        "Ropa térmica por capas y casaca de abrigo",
+        "Casaca impermeable o cortaviento",
+        "Guantes y gorro térmico",
+        "Protector solar y lentes de sol con protección UV",
+        "Linterna frontal con baterías de repuesto",
+        "Bastones de trekking",
+        "Snacks energéticos: chocolates, frutos secos y barras",
+        "Medicamentos personales",
+        "Papel higiénico y artículos de higiene personal"
+      ],
+      "note": "Requiere buena condición física y una aclimatación adecuada. La llegada a la cumbre no está garantizada: el guía puede modificar o suspender el ascenso por seguridad. Waiky Adventours alquila determinados equipos de montaña en su oficina de Arequipa, sujeto a disponibilidad."
+    },
+    "misti-full-day": {
+      "name": "Misti · Full Day",
+      "description": "Un ascenso nocturno al volcán Misti (5,825 m), símbolo natural de Arequipa, con salida la noche anterior, traslado en 4x4 y guía especializado en alta montaña.",
+      "itinerary": [
+        "Recojo a las 10:00 p. m. de la noche anterior en el hotel o punto acordado. Traslado en 4x4 por la ruta Norte – Aguada Blanca hasta unos 4,300 m.",
+        "Revisión del equipo e indicaciones de seguridad. Ascenso nocturno y progresivo por terreno volcánico, con pausas de hidratación y descanso.",
+        "Tras 6 a 7 horas de caminata, cumbre del Misti con vistas de Arequipa y de los volcanes Chachani y Pichu Pichu.",
+        "Descenso de 4 a 5 horas por la misma ruta y retorno en 4x4 a Arequipa."
+      ],
+      "includes": [
+        "Guía especializado en alta montaña",
+        "Transporte privado 4x4 de ida y retorno desde Arequipa",
+        "Equipo de montaña: chaqueta, pantalón y guantes de esquí",
+        "Equipo técnico de seguridad según las condiciones de la ruta",
+        "Oxígeno de emergencia",
+        "Botiquín de primeros auxilios",
+        "Equipo de comunicación"
+      ],
+      "excludes": [
+        "Alimentación y bebidas durante la expedición",
+        "Calzado de montaña",
+        "Mochila y equipo personal",
+        "Linterna frontal y baterías",
+        "Bastones de trekking",
+        "Gastos personales"
+      ],
+      "bring": [
+        "Mochila de montaña de 30 L como mínimo",
+        "Al menos 3 L de agua por persona",
+        "Bebidas con electrolitos o sales de rehidratación",
+        "Snacks energéticos: chocolates, frutos secos y barras",
+        "Calzado de trekking con buena suela y agarre",
+        "Linterna frontal con baterías de repuesto",
+        "Bastones de trekking",
+        "Casaca impermeable o cortaviento",
+        "Ropa térmica por capas y casaca de abrigo",
+        "Guantes y gorro térmico",
+        "Protector solar y lentes de sol con protección UV",
+        "Papel higiénico y artículos de higiene personal",
+        "Medicamentos personales"
+      ],
+      "note": "Salida a las 10:00 p. m. de la noche anterior para un ascenso nocturno, con temperaturas de entre -10 °C y -12 °C en los sectores altos. Requiere buena condición física y una aclimatación adecuada. La llegada a la cumbre no está garantizada: el guía puede modificar o suspender el ascenso por seguridad."
+    },
+    "misti-chiguata": {
+      "name": "Misti · Sur Chiguata",
+      "description": "Una ascensión al volcán Misti para descubrir los paisajes de Arequipa y su cráter, con guía especializado y una noche en campamento.",
+      "itinerary": [
+        "Traslado hacia Chiguata y las Pampas del Misti. Caminata de 5 a 6 horas al campamento. Cada viajero lleva su almuerzo y snack. Cena y noche en carpas.",
+        "Desayuno y ascenso de 5 a 6 horas. Visita opcional al cráter. Descenso al campamento, regreso al vehículo y retorno a Arequipa."
+      ],
+      "includes": [
+        "Guía especializado en alta montaña",
+        "Transporte privado 4x4",
+        "Briefing previo a la salida",
+        "Oxígeno en el vehículo y botiquín",
+        "Equipo de comunicación",
+        "Carpas, colchonetas y equipo de cocina",
+        "1 cena y 1 desayuno"
+      ],
+      "excludes": ["Bolsa de dormir", "Bastones de trekking", "Gastos extras"],
+      "bring": [
+        "Mochila de al menos 70 L",
+        "Al menos 5 L de agua",
+        "Bolsa de dormir y zapatos de trekking",
+        "Linterna, protector solar y lentes de sol",
+        "Ropa impermeable y medicamentos personales"
+      ],
+      "note": ""
+    },
+    "chachani-1-dia": {
+      "name": "Chachani · 1 día",
+      "description": "Un ascenso de un día al Nevado Chachani (6,075 m), una alternativa para alcanzar una cumbre de más de 6,000 metros con acceso en 4x4 y guía especializado.",
+      "itinerary": [
+        "Recojo en el hotel o punto acordado y traslado en 4x4 por caminos de montaña hasta unos 5,000 m.",
+        "Revisión del equipo e indicaciones de seguridad. Ascenso progresivo por terreno arenoso y pedregoso, con posibles sectores de nieve o hielo según la temporada.",
+        "Tras 5 a 6 horas de caminata, cumbre del Chachani con vistas de los volcanes y montañas que rodean Arequipa.",
+        "Descenso de 3 a 4 horas por la misma ruta y retorno en 4x4 a Arequipa."
+      ],
+      "includes": [
+        "Guía especializado en alta montaña",
+        "Transporte privado 4x4 de ida y retorno desde Arequipa",
+        "Equipo de montaña: chaqueta, pantalón y guantes de esquí",
+        "Crampones, piolet y cuerda de seguridad cuando la ruta lo requiera",
+        "Oxígeno de emergencia",
+        "Botiquín de primeros auxilios",
+        "Equipo de comunicación"
+      ],
+      "excludes": [
+        "Alimentación y bebidas durante la expedición",
+        "Calzado de montaña",
+        "Mochila y equipo personal",
+        "Linterna frontal y baterías",
+        "Bastones de trekking",
+        "Gastos personales"
+      ],
+      "bring": [
+        "Mochila de montaña de 30 L como mínimo",
+        "Al menos 3 L de agua por persona",
+        "Bebidas con electrolitos o sales de rehidratación",
+        "Snacks energéticos: chocolates, frutos secos y barras",
+        "Calzado de trekking con buena suela y agarre",
+        "Linterna frontal con baterías de repuesto",
+        "Bastones de trekking",
+        "Casaca impermeable o cortaviento",
+        "Ropa térmica por capas y casaca de abrigo",
+        "Guantes y gorro térmico",
+        "Protector solar y lentes de sol con protección UV",
+        "Papel higiénico y artículos de higiene personal",
+        "Medicamentos personales"
+      ],
+      "note": "Requiere buena condición física y una aclimatación adecuada. La llegada a la cumbre no está garantizada: el guía puede modificar o suspender el ascenso por seguridad."
+    },
+    "chachani-2-dias": {
+      "name": "Chachani · 2 días",
+      "description": "Una expedición de dos días a uno de los seismiles más accesibles del sur del Perú, por la ruta convencional y con noche en Campo Inca, a unos 5,170 m.",
+      "itinerary": [
+        "Recojo a las 8:00 a. m. y traslado en 4x4, de unas 3 horas, hasta la zona de aproximación a unos 5,000 m. Caminata de unas 2 horas hasta Campo Inca (5,170 m). Campamento, almuerzo, cena e indicaciones del guía.",
+        "Salida hacia las 3:00 a. m. y ascenso de 5 a 6 horas hasta la cumbre, a 6,075 m. Descenso al campamento, encuentro con el vehículo y retorno de unas 2 horas y media a Arequipa. Incluye desayuno."
+      ],
+      "includes": [
+        "Guía especializado en alta montaña",
+        "Transporte privado 4x4 de ida y retorno desde Arequipa",
+        "Briefing técnico y de seguridad previo a la expedición",
+        "Equipo de campamento: carpas y colchonetas",
+        "Equipo de cocina",
+        "1 almuerzo, 1 cena y 1 desayuno",
+        "Crampones, piolet y cuerda de seguridad cuando la ruta lo requiera",
+        "Oxígeno de emergencia",
+        "Botiquín de primeros auxilios",
+        "Equipo de comunicación"
+      ],
+      "excludes": [
+        "Bolsa de dormir para temperaturas de alta montaña",
+        "Bastones de trekking",
+        "Mochila y equipo personal",
+        "Alimentos, bebidas y snacks adicionales",
+        "Alquiler de equipo personal no incluido",
+        "Gastos personales"
+      ],
+      "bring": [
+        "Mochila de montaña de 60 a 70 L",
+        "Bolsa de dormir adecuada para las temperaturas previstas",
+        "Al menos 4 L de agua por persona",
+        "Botas de montaña con buena sujeción",
+        "Ropa térmica por capas y casaca de abrigo",
+        "Casaca impermeable o cortaviento",
+        "Guantes y gorro térmico",
+        "Protector solar y lentes de sol con protección UV",
+        "Linterna frontal con baterías de repuesto",
+        "Bastones de trekking",
+        "Snacks energéticos: chocolates, frutos secos y barras",
+        "Medicamentos personales",
+        "Papel higiénico y artículos de higiene personal"
+      ],
+      "note": "Requiere buena condición física y una aclimatación adecuada. La llegada a la cumbre no está garantizada: el guía puede modificar o suspender el ascenso por seguridad. Waiky Adventours alquila determinados equipos de montaña en su oficina de Arequipa, sujeto a disponibilidad."
+    },
+    "pichu-pichu-coronado": {
+      "name": "Pichu Pichu · Coronado",
+      "description": "Un ascenso de un día al Nevado Coronado (5,664 m), en el entorno de la Reserva Nacional Salinas y Aguada Blanca, con vestigios de una plataforma inca y visita a la Laguna Salinas.",
+      "itinerary": [
+        "Recojo en el alojamiento y traslado en 4x4 hacia la Reserva Nacional Salinas y Aguada Blanca, hasta el inicio de la caminata.",
+        "Ascenso de unas 7 horas por terreno de montaña, con vistas de la cordillera volcánica y los vestigios de una antigua plataforma inca.",
+        "Cumbre del Coronado, con panorámica de los volcanes Misti, Chachani, Pichu Pichu, Ampato y Hualca Hualca.",
+        "Descenso de unas 3 horas, visita a la Laguna Salinas (4,300 m) y retorno a Arequipa."
+      ],
+      "includes": [
+        "Guía especializado en alta montaña",
+        "Transporte privado 4x4 de ida y retorno desde Arequipa"
+      ],
+      "excludes": [
+        "Alimentación y bebidas durante la expedición",
+        "Calzado de montaña",
+        "Mochila y equipo personal",
+        "Linterna frontal y baterías",
+        "Bastones de trekking",
+        "Gastos personales"
+      ],
+      "bring": [
+        "Mochila de montaña de 40 L como mínimo",
+        "Al menos 3 L de agua por persona",
+        "Bebidas con electrolitos o sales de rehidratación",
+        "Snacks energéticos: chocolates, frutos secos y barras",
+        "Calzado de trekking con buena suela y agarre",
+        "Bastones de trekking",
+        "Casaca impermeable o cortaviento",
+        "Linterna frontal con baterías de repuesto",
+        "Ropa térmica por capas y casaca de abrigo",
+        "Guantes y gorro térmico",
+        "Protector solar y lentes de sol con protección UV",
+        "Papel higiénico y artículos de higiene personal",
+        "Medicamentos personales"
+      ],
+      "note": "Requiere buena condición física y una aclimatación adecuada. La llegada a la cumbre no está garantizada: el guía puede modificar o suspender el ascenso por seguridad. El avistamiento de flamencos en la Laguna Salinas depende de la temporada y no está garantizado."
+    },
+    "pichu-pichu-simbral": {
+      "name": "Pichu Pichu · Cumbre Simbral",
+      "description": "Una jornada de montaña y naturaleza: la Laguna de Salinas y su fauna altoandina, el ascenso a la Cumbre Simbral, en el macizo del Pichu Pichu, y el tradicional distrito de Chiguata.",
+      "itinerary": [
+        "Recojo en el alojamiento y salida en 4x4 hacia el Pichu Pichu y la Reserva Nacional de Salinas y Aguada Blanca.",
+        "Laguna de Salinas (4,300 m): paisajes altoandinos, observación de aves y actividades tradicionales de las comunidades locales.",
+        "Traslado al inicio de la caminata y ascenso a la Cumbre Simbral, con vistas del entorno volcánico.",
+        "Retorno con parada en Chiguata, entre andenerías, campiña y arquitectura tradicional, y llegada a Arequipa."
+      ],
+      "includes": [
+        "Guía especializado en alta montaña",
+        "Transporte privado 4x4 de ida y retorno desde Arequipa",
+        "Box lunch",
+        "Oxígeno de emergencia",
+        "Botiquín de primeros auxilios",
+        "Equipo de comunicación"
+      ],
+      "excludes": [
+        "Bastones de trekking",
+        "Alimentos, bebidas y snacks adicionales",
+        "Medicamentos personales",
+        "Gastos personales"
+      ],
+      "bring": [
+        "Mochila pequeña de trekking",
+        "2 L de agua por persona",
+        "Calzado de trekking con buena suela y agarre",
+        "Casaca impermeable o cortaviento",
+        "Guantes y gorro térmico",
+        "Protector solar y lentes de sol con protección UV",
+        "Bastones de trekking",
+        "Snacks energéticos: chocolates, frutos secos y barras",
+        "Papel higiénico y artículos de higiene personal",
+        "Medicamentos personales",
+        "Poncho impermeable en temporada de lluvias (diciembre a abril)"
+      ],
+      "note": "Requiere buena aclimatación previa. La observación de fauna depende de la temporada, y el ascenso está sujeto al clima, al estado de la ruta y a la evaluación del guía."
+    },
+    "pichu-pichu-monte-blanco": {
+      "name": "Pichu Pichu · Monte Blanco",
+      "description": "Un ascenso de un día a la Cumbre Monte Blanco (5,550 m), en el macizo del Pichu Pichu, con salida de madrugada, traslado en 4x4 y vistas de la Reserva Nacional de Salinas y Aguada Blanca.",
+      "itinerary": [
+        "Recojo a las 2:00 a. m. en el hotel o punto acordado. Traslado en 4x4 por caminos de montaña hasta las faldas del Pichu Pichu, a unos 4,500 m.",
+        "Revisión del equipo e indicaciones de seguridad. Ascenso progresivo por terreno volcánico de ceniza, tierra suelta y roca, con pausas de hidratación y descanso.",
+        "Tras 5 a 6 horas de caminata, Cumbre Monte Blanco con vistas de los volcanes Misti, Chachani y Ubinas y de los paisajes altoandinos de la reserva.",
+        "Descenso de 2 a 3 horas por la misma ruta y retorno en 4x4 a Arequipa."
+      ],
+      "includes": [
+        "Guía especializado en alta montaña",
+        "Transporte privado 4x4 de ida y retorno desde Arequipa",
+        "Equipo de montaña: chaqueta, pantalón y guantes de esquí",
+        "Equipo técnico de seguridad según las condiciones de la ruta",
+        "Oxígeno de emergencia",
+        "Botiquín de primeros auxilios",
+        "Equipo de comunicación"
+      ],
+      "excludes": [
+        "Alimentación y bebidas durante la expedición",
+        "Calzado de montaña",
+        "Mochila y equipo personal",
+        "Linterna frontal y baterías",
+        "Bastones de trekking",
+        "Gastos personales"
+      ],
+      "bring": [
+        "Mochila de montaña de 25 a 30 L como mínimo",
+        "Al menos 3 L de agua por persona",
+        "Bebidas con electrolitos o sales de rehidratación",
+        "Snacks energéticos: chocolates, frutos secos y barras",
+        "Calzado de trekking con buena suela y agarre",
+        "Linterna frontal con baterías de repuesto",
+        "Bastones de trekking",
+        "Casaca impermeable o cortaviento",
+        "Ropa térmica por capas y casaca de abrigo",
+        "Guantes y gorro térmico",
+        "Protector solar y lentes de sol con protección UV",
+        "Papel higiénico y artículos de higiene personal",
+        "Medicamentos personales"
+      ],
+      "note": "Salida a las 2:00 a. m. para un ascenso de madrugada, con temperaturas muy bajas. Requiere buena condición física y una aclimatación adecuada. La llegada a la cumbre no está garantizada: el guía puede modificar o suspender el ascenso por seguridad."
+    },
+    "coropuna": {
+      "name": "Nevado Coropuna",
+      "description": "Una expedición de alta montaña al Nevado Coropuna (6,425 m), uno de los grandes desafíos del sur del Perú, dirigida a montañistas con experiencia previa en altura.",
+      "itinerary": [
+        "Recojo hacia las 2:00 a. m. y viaje en 4x4 hasta la zona de acceso. Aproximación a pie al campamento de altura, instalación de carpas e indicaciones del guía para la jornada de cumbre.",
+        "Salida de madrugada y ascenso de 6 a 8 horas por terreno de alta montaña, con nieve o glaciar según las condiciones. Descenso al campamento y retorno en vehículo a Arequipa."
+      ],
+      "includes": [
+        "Guía especializado en alta montaña",
+        "Transporte privado 4x4 de ida y retorno desde Arequipa",
+        "Briefing técnico y de seguridad previo a la expedición",
+        "Equipo de campamento: carpas y colchonetas",
+        "Equipo de cocina",
+        "1 almuerzo, 1 cena y 1 desayuno",
+        "Crampones, piolet y cuerda de seguridad cuando la ruta lo requiera",
+        "Oxígeno de emergencia",
+        "Botiquín de primeros auxilios",
+        "Equipo de comunicación"
+      ],
+      "excludes": [
+        "Bolsa de dormir para temperaturas de alta montaña",
+        "Bastones de trekking",
+        "Mochila y equipo personal",
+        "Alimentos, bebidas y snacks adicionales",
+        "Alquiler de equipo personal no incluido",
+        "Gastos personales"
+      ],
+      "bring": [
+        "Mochila de montaña de 60 a 70 L",
+        "Bolsa de dormir adecuada para las temperaturas previstas",
+        "Agua suficiente para toda la salida",
+        "Botas de montaña con buena sujeción",
+        "Ropa térmica por capas y casaca de abrigo",
+        "Casaca impermeable o cortaviento",
+        "Guantes y gorro térmico",
+        "Protector solar y lentes de sol con protección UV",
+        "Linterna frontal con baterías de repuesto",
+        "Bastones de trekking",
+        "Snacks energéticos: chocolates, frutos secos y barras",
+        "Medicamentos personales",
+        "Papel higiénico y artículos de higiene personal"
+      ],
+      "note": "Expedición no recomendada para principiantes sin experiencia en alta montaña. Requiere buena condición física y una aclimatación adecuada. La llegada a la cumbre no está garantizada: el guía puede modificar o suspender el ascenso por seguridad. Waiky Adventours alquila determinados equipos de montaña en su oficina de Arequipa, sujeto a disponibilidad."
+    },
+    "ampato": {
+      "name": "Nevado Ampato",
+      "description": "Una expedición de dos días al Nevado Ampato (6,318 m), una de las montañas más emblemáticas del sur del Perú, con aproximación progresiva a los campamentos de altura.",
+      "itinerary": [
+        "Recojo a las 5:00 a. m. y viaje en 4x4 hacia Sallalli. Aproximación de unas 5 horas al campamento base (4,700 m) y unas 4 horas más hasta el Campo 1 (5,400 m), donde se pasa la noche. Almuerzo y cena.",
+        "Salida de madrugada y ascenso de unas 6 horas hasta la cumbre, a 6,318 m. Descenso al Campo 1 y al punto de encuentro con el vehículo, y retorno a Arequipa. Incluye desayuno."
+      ],
+      "includes": [
+        "Guía especializado en alta montaña",
+        "Transporte privado 4x4 de ida y retorno desde Arequipa",
+        "Briefing técnico y de seguridad previo a la expedición",
+        "Equipo de campamento: carpas y colchonetas",
+        "Equipo de cocina",
+        "1 almuerzo, 1 cena y 1 desayuno",
+        "Crampones, piolet y cuerda de seguridad cuando la ruta lo requiera",
+        "Oxígeno de emergencia",
+        "Botiquín de primeros auxilios",
+        "Equipo de comunicación"
+      ],
+      "excludes": [
+        "Bolsa de dormir para temperaturas de alta montaña",
+        "Bastones de trekking",
+        "Alimentos, bebidas y snacks adicionales",
+        "Alquiler de equipo personal no incluido",
+        "Gastos personales"
+      ],
+      "bring": [
+        "Mochila de montaña de 60 a 70 L",
+        "Bolsa de dormir adecuada para las temperaturas previstas",
+        "Al menos 4 L de agua por persona",
+        "Botas de montaña con buena sujeción",
+        "Ropa térmica por capas y casaca de abrigo",
+        "Casaca impermeable o cortaviento",
+        "Guantes y gorro térmico",
+        "Protector solar y lentes de sol con protección UV",
+        "Linterna frontal con baterías de repuesto",
+        "Bastones de trekking",
+        "Snacks energéticos: chocolates, frutos secos y barras",
+        "Medicamentos personales",
+        "Papel higiénico y artículos de higiene personal",
+        "Poncho impermeable en temporada de lluvias (diciembre a abril)"
+      ],
+      "note": "Requiere buena condición física y una aclimatación adecuada. La llegada a la cumbre no está garantizada: el guía puede modificar o suspender el ascenso por seguridad. La visita a sectores arqueológicos relacionados con la Dama de Ampato depende de la ruta autorizada y de la coordinación previa. Waiky Adventours alquila determinados equipos de montaña en su oficina de Arequipa, sujeto a disponibilidad."
+    },
+    "hualca-hualca": {
+      "name": "Hualca Hualca",
+      "description": "Una expedición de alta montaña al Nevado Hualca Hualca (6,025 m), en el entorno del Valle del Colca, parte del complejo volcánico que forma con el Ampato y el Sabancaya.",
+      "itinerary": [
+        "Recojo hacia las 2:00 a. m. y viaje en 4x4 hacia los géiseres de Pinchollo. Caminata por terreno volcánico hasta el campamento de altura, a unos 5,200 m. Instalación de carpas e indicaciones técnicas del guía.",
+        "Salida entre la 1:30 y las 2:00 a. m. y ascenso de unas 6 horas por pendientes de material suelto y sectores de cresta. Descenso al campamento, encuentro con el vehículo y retorno a Arequipa."
+      ],
+      "includes": [
+        "Guía especializado en alta montaña",
+        "Transporte privado 4x4 de ida y retorno desde Arequipa",
+        "Equipo de campamento: carpas y colchonetas",
+        "Equipo de cocina",
+        "Comidas de los dos días, según el programa confirmado",
+        "Briefing técnico y de seguridad previo a la expedición",
+        "Botiquín de primeros auxilios",
+        "Equipo de comunicación"
+      ],
+      "excludes": [
+        "Bolsa de dormir para temperaturas de alta montaña",
+        "Mochila y equipo personal",
+        "Bastones de trekking",
+        "Botas de alta montaña, polainas y equipo técnico personal (crampones, piolet, casco, arnés)",
+        "Alimentos, bebidas y snacks adicionales",
+        "Alquiler de equipo personal no incluido",
+        "Gastos personales",
+        "Entradas o tarifas turísticas, si fueran aplicables"
+      ],
+      "bring": [
+        "Mochila de montaña de 60 a 70 L",
+        "Bolsa de dormir adecuada para las temperaturas previstas",
+        "Agua suficiente para toda la salida",
+        "Botas de montaña con buena sujeción",
+        "Ropa térmica por capas y casaca de abrigo",
+        "Casaca impermeable o cortaviento",
+        "Guantes y gorro térmico",
+        "Protector solar y lentes de sol con protección UV",
+        "Linterna frontal con baterías de repuesto",
+        "Bastones de trekking",
+        "Polainas",
+        "Snacks energéticos: chocolates, frutos secos y barras",
+        "Medicamentos personales",
+        "Papel higiénico y artículos de higiene personal"
+      ],
+      "note": "Para montañistas con buena condición física y experiencia previa en caminatas de altura. Requiere buena condición física y una aclimatación adecuada. La llegada a la cumbre no está garantizada: el guía puede modificar o suspender el ascenso por seguridad. Waiky Adventours alquila determinados equipos de montaña en su oficina de Arequipa, sujeto a disponibilidad."
+    },
+    "mismi": {
+      "name": "Nevado Mismi",
+      "description": "Una excursión de un día a la Cordillera Chila para conocer las nacientes de Carhuasanta, en el entorno del Nevado Mismi, consideradas parte de las fuentes más remotas del río Amazonas.",
+      "itinerary": [
+        "Recojo hacia las 3:00 a. m. y viaje hacia el Valle del Colca, con una breve parada en Chivay.",
+        "Continuación en 4x4 por Tuti y Ran Ran hasta la zona de acceso a Carhuasanta, a unos 5,160 m.",
+        "Caminata de reconocimiento, de 30 minutos a 2 horas, hasta las nacientes y las placas conmemorativas de las expediciones.",
+        "Retorno a Chivay, con parada para almorzar por cuenta de cada viajero, y llegada a Arequipa por la tarde o noche."
+      ],
+      "includes": [
+        "Guía especializado",
+        "Transporte privado 4x4 de ida y retorno desde Arequipa",
+        "Equipo de comunicación",
+        "Botiquín de primeros auxilios",
+        "Oxígeno de emergencia"
+      ],
+      "excludes": [
+        "Alimentación y bebidas durante la expedición",
+        "Desayuno y almuerzo",
+        "Bastones de trekking",
+        "Mochila y equipo personal",
+        "Gastos personales",
+        "Propinas"
+      ],
+      "bring": [
+        "Mochila pequeña de 15 a 20 L",
+        "Agua suficiente para toda la salida",
+        "Bebidas con electrolitos o sales de rehidratación",
+        "Snacks energéticos: chocolates, frutos secos y barras",
+        "Calzado de trekking con buena suela y agarre",
+        "Casaca impermeable o cortaviento",
+        "Ropa térmica por capas y casaca de abrigo",
+        "Guantes y gorro térmico",
+        "Protector solar y lentes de sol con protección UV",
+        "Papel higiénico y artículos de higiene personal",
+        "Medicamentos personales"
+      ],
+      "note": "Visita turística y ecológica a las nacientes de Carhuasanta: no contempla el ascenso a la cumbre del Mismi (5,597 m). Requiere aclimatación previa; el acceso depende del estado de la ruta y del clima."
+    },
+    "ruta-del-sillar": {
+      "name": "Ruta del Sillar",
+      "description": "Conoce la piedra volcánica que da identidad a Arequipa y el trabajo de los maestros alarifes en las canteras y la Quebrada de Culebrillas.",
+      "itinerary": [
+        "Visita a la cantera y demostración del trabajo de los alarifes.",
+        "Caminata de aproximadamente 20 minutos en Culebrillas, con petroglifos y apachetas. Retorno a la ciudad."
+      ],
+      "includes": [],
+      "excludes": ["Ingresos y gastos extras"],
+      "bring": [
+        "Ropa cómoda para caminar",
+        "Agua y mochila pequeña",
+        "Protector solar y lentes de sol",
+        "Repelente"
+      ],
+      "note": ""
+    },
+    "laguna-de-salinas": {
+      "name": "Laguna de Salinas",
+      "description": "Un lago salado altoandino entre montañas y volcanes. El recorrido disponible incluye miradores de Chiguata y paisajes de yareta, tola y queñuales.",
+      "itinerary": [],
+      "includes": [],
+      "excludes": [],
+      "bring": [],
+      "note": ""
+    },
+    "rafting-rio-chili": {
+      "name": "Rafting · Río Chili",
+      "description": "Una aventura en el Valle de Chilina, cerca de Arequipa: 6 km de navegación y aproximadamente 1 hora y 15 minutos en el agua.",
+      "itinerary": [
+        "Recojo en el punto acordado y preparación del equipo.",
+        "Traslado al río y charla de seguridad antes de navegar.",
+        "Recorrido en el río, cambio de ropa y retorno al punto de recojo."
+      ],
+      "includes": [
+        "Conductor de rafting y kayakista de seguridad",
+        "Equipo personal de río",
+        "Movilidad desde Cercado, Yanahuara o Cayma",
+        "Snacks"
+      ],
+      "excludes": [],
+      "bring": [
+        "Ropa cómoda para caminar",
+        "Agua y mochila pequeña",
+        "Protector solar y lentes de sol",
+        "Toalla, sandalias y ropa de baño o muda"
+      ],
+      "note": "Salidas diarias: 8:00, 11:00 y 14:00. Fotos, vídeos y dron son opcionales y se coordinan durante el tour."
+    },
+    "bike-trail": {
+      "name": "Bike Trail · Pichu Pichu",
+      "description": "Un descenso en bicicleta desde las faldas del Pichu Pichu, de 4,300 a 2,300 m, entre arena, piedra y vistas de los paisajes de Arequipa.",
+      "itinerary": [
+        "Traslado a las faldas del Pichu Pichu por Chiguata.",
+        "Inicio en arena y piedras pequeñas. Tras los primeros 10 km, la ruta pasa por piedras de mayor tamaño.",
+        "Descenso por distintos circuitos desde la base de la montaña."
+      ],
+      "includes": [
+        "Transporte turístico",
+        "Bicicleta de montaña con suspensión delantera",
+        "Casco, guantes, rodilleras y coderas",
+        "Kit de herramientas",
+        "Guía en español o inglés"
+      ],
+      "excludes": [],
+      "bring": [
+        "Ropa cómoda para caminar",
+        "Agua y mochila pequeña",
+        "Protector solar y lentes de sol",
+        "Casaca cortavientos, pantalón largo y snacks"
+      ],
+      "note": ""
+    },
+    "escalada-en-roca": {
+      "name": "Escalada · Valle de Chilina",
+      "description": "Escalada deportiva a orillas del río Chili, en el sector Charcani. Paredes de 10 a 25 m y una introducción a la actividad con monitor.",
+      "itinerary": [
+        "Recojo en hotel y salida hacia el Valle de Chilina a las 10:00.",
+        "Introducción y capacitación en Charcani. Actividad desde las 10:30 hasta las 13:30.",
+        "Retorno al centro de Arequipa hacia las 14:00."
+      ],
+      "includes": [
+        "Recojo en hotel",
+        "Grupos de máximo 4 personas",
+        "Monitor en español o inglés",
+        "Arnés, casco, zapatos y magnesio",
+        "Snack"
+      ],
+      "excludes": [],
+      "bring": [
+        "Ropa cómoda para caminar",
+        "Agua y mochila pequeña",
+        "Protector solar y lentes de sol",
+        "Repelente y ropa larga deportiva"
+      ],
+      "note": ""
+    }
+  },
+  "content": {
+    "heroEyebrow": "ANDES PERUANOS · AREQUIPA",
+    "heroDesc": "La montaña, el río, el camino.\nTu próxima experiencia empieza aquí.",
+    "featuredTitle": "Experiencias que dejan huella",
+    "featuredEyebrow": "ELIGE TU CAMINO",
+    "featuredDesc": "Una selección para descubrir Arequipa desde otra perspectiva.",
+    "categoryTitle": "No todos los caminos son iguales.",
+    "destinationTitle": "Arequipa.\nMucho más que la Ciudad Blanca.",
+    "destinationDesc": "Entre volcanes, canteras de sillar y paisajes altoandinos, Arequipa reúne aventura, cultura y naturaleza en un solo destino.",
+    "discoverArequipa": "Descubrir Arequipa",
+    "localEyebrow": "DESDE AREQUIPA, CON WAIKY",
+    "localTitle": "Conocemos el camino.\nQueremos compartirlo contigo.",
+    "aboutBody": "Somos una empresa peruana ubicada en Arequipa. Nuestra especialidad empezó con el turismo convencional y se amplió al turismo de aventura y especializado. Nuestro equipo ofrece atención personalizada y cuenta con guías especializados en alta montaña y distintas modalidades de aventura.",
+    "localRoutes": "Rutas no tradicionales",
+    "personal": "Atención personalizada",
+    "guides": "Guías especializados",
+    "ctaTitle": "¿A dónde te lleva\ntu próxima aventura?",
+    "ctaDesc": "Conversemos sobre tu viaje. Nosotros te ayudamos con el siguiente paso.",
+    "mission": "Nuestra misión",
+    "missionBody": "Brindar asesoría especializada que se ajuste a las necesidades y expectativas de cada viajero, con acompañamiento antes, durante y después del viaje.",
+    "vision": "Nuestra visión",
+    "visionBody": "Crecer como referente regional de turismo de aventura, incorporando tecnología y prácticas amigables con el medio ambiente y la sostenibilidad.",
+    "schoolBody": "Organizamos y asesoramos viajes de promoción para colegios, institutos y universidades. Diseñamos viajes culturales y de diversión, con énfasis en el compañerismo y los valores ecológicos, históricos y culturales.",
+    "schoolPlanning": "Una propuesta a tu medida",
+    "schoolPlanningBody": "Elige el destino y las fechas. Nuestro equipo te asesora en la organización y las reservas de un programa personalizado.",
+    "schoolSupport": "Acompañamiento en la preparación",
+    "schoolSupportBody": "Los programas en Perú pueden incluir traslados desde el centro educativo al aeropuerto o estación de bus, filmación y asesoramiento sobre documentos y permisos notariales. Los servicios se acuerdan en cada propuesta.",
+    "schoolAdvance": "Planificar con anticipación",
+    "schoolAdvanceBody": "Recomendamos reservar con un mínimo de 6 meses de anticipación por la alta demanda durante las vacaciones escolares.",
+    "footerDesc": "Montaña, aventura y cultura.\nDesde Arequipa, Perú.",
+    "mountainNote": "Confirma con nuestro equipo los requisitos de preparación y las condiciones del programa antes de reservar."
+  }
+}
