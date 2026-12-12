@@ -120,10 +120,21 @@ async function worker() {
 
 const started = Date.now();
 await Promise.all(Array.from({ length: 8 }, worker));
+
+const expectedNotFound = [
+  "/es/tours/no-existe",
+  "/es/ruta-inexistente",
+  "/en/tours/tour-inexistente",
+];
+for (const path of expectedNotFound) {
+  const response = await get(path);
+  if (response.status !== 404)
+    failures.push(`${path} → se esperaba 404 y devolvió ${response.status}`);
+}
 const seconds = ((Date.now() - started) / 1000).toFixed(1);
 
 console.log(`Destino: ${target ?? "build local (.output)"}`);
-console.log(`Rutas comprobadas: ${queue.length} en ${seconds}s`);
+console.log(`Rutas comprobadas: ${queue.length + expectedNotFound.length} en ${seconds}s`);
 for (const locale of locales)
   console.log(`  ${locale}: ${perLocale[locale].ok} ok · ${perLocale[locale].fail} fallos`);
 if (failures.length) {

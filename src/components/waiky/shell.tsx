@@ -7,7 +7,7 @@ import { contact, getLocale, locales } from "@/data/site";
 import { dictionary } from "@/data/i18n";
 import { whatsappLink } from "@/data/whatsapp";
 import { PageLink, currentPage, type Page } from "./navigation";
-import { trackEvent } from "@/data/analytics";
+import { trackEvent, configureAnalytics } from "@/data/analytics";
 export function SiteShell({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const locale = getLocale(pathname.split("/")[1]);
@@ -16,6 +16,14 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false);
   const [languageOpen, setLanguageOpen] = useState(false);
   const current = currentPage(pathname);
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const target = window as unknown as { dataLayer?: Record<string, unknown>[] };
+    configureAnalytics((event) => {
+      target.dataLayer = target.dataLayer ?? [];
+      target.dataLayer.push({ ...event });
+    });
+  }, []);
   useEffect(() => {
     document.documentElement.lang = locale;
     setOpen(false);
