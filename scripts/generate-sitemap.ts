@@ -1,5 +1,5 @@
 import { writeFileSync } from "node:fs";
-import { categories, locales, tours } from "../src/data/site";
+import { categories, locales, tours } from "../src/data/site.ts";
 const raw = process.env["VITE_SITE_URL"];
 if (!raw)
   throw new Error(
@@ -17,6 +17,7 @@ const paths = [
   "/nosotros",
   "/viajes-escolares",
   "/contacto",
+  "/legal",
   ...categories.map((c) => `/experiencias/${c}`),
   ...tours.map((t) => `/tours/${t.id}`),
 ];
@@ -30,3 +31,26 @@ writeFileSync(
   "public/sitemap.xml",
   `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${entries.join("")}</urlset>\n`,
 );
+writeFileSync(
+  "public/robots.txt",
+  [
+    "User-agent: Googlebot",
+    "Allow: /",
+    "",
+    "User-agent: Bingbot",
+    "Allow: /",
+    "",
+    "User-agent: Twitterbot",
+    "Allow: /",
+    "",
+    "User-agent: facebookexternalhit",
+    "Allow: /",
+    "",
+    "User-agent: *",
+    "Allow: /",
+    "",
+    `Sitemap: ${origin}/sitemap.xml`,
+    "",
+  ].join("\n"),
+);
+console.log(`sitemap.xml y robots.txt generados para ${origin} (${entries.length} URL)`);

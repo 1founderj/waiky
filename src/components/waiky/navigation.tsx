@@ -10,7 +10,8 @@ export type Page =
   | "tour"
   | "about"
   | "schools"
-  | "contact";
+  | "contact"
+  | "legal";
 export function PageLink({
   locale,
   page,
@@ -58,6 +59,8 @@ export function PageLink({
       return <Link to="/$locale/viajes-escolares" params={{ locale }} {...shared} />;
     case "contact":
       return <Link to="/$locale/contacto" params={{ locale }} {...shared} />;
+    case "legal":
+      return <Link to="/$locale/legal" params={{ locale }} {...shared} />;
   }
 }
 export function currentPage(pathname: string): { page: Page; slug: string } {
@@ -76,6 +79,8 @@ export function currentPage(pathname: string): { page: Page; slug: string } {
       return { page: "schools", slug };
     case "contacto":
       return { page: "contact", slug };
+    case "legal":
+      return { page: "legal", slug };
     default:
       return { page: "home", slug: "" };
   }

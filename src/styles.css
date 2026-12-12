@@ -689,6 +689,20 @@ h2 {
   font-size: 10px;
   color: var(--muted-foreground);
 }
+.price-before {
+  color: var(--muted-foreground);
+  text-decoration: line-through;
+}
+.tour-card-bottom .price-before {
+  font-size: 12px;
+  margin-left: 7px;
+}
+.booking-price .price-before {
+  text-decoration: none;
+}
+.booking-price .price-before s {
+  text-decoration: line-through;
+}
 .text-link {
   display: inline-flex;
   align-items: center;
@@ -896,6 +910,65 @@ h2 {
   justify-content: space-between;
   font-size: 9px;
   color: var(--hero-muted);
+}
+.footer-legal {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+}
+.footer-legal a {
+  color: var(--hero-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer-legal a:hover {
+  color: var(--hero-foreground);
+}
+.legal-page {
+  max-width: 78ch;
+  padding-top: 10px;
+  padding-bottom: 24px;
+}
+.legal-updated {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  margin-bottom: 26px;
+}
+.legal-section {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 12px;
+  padding: 22px 0;
+  border-top: 1px solid var(--border);
+}
+.legal-index {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted-foreground);
+  padding-top: 4px;
+}
+.legal-section h2 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+.legal-section p,
+.legal-contact p {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--muted-foreground);
+  margin-bottom: 9px;
+}
+.legal-contact {
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+.legal-contact h2 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  margin-bottom: 6px;
 }
 .floating-whatsapp {
   position: fixed;

@@ -253,7 +253,7 @@ export function Catalog({ locale, category }: { locale: Locale; category?: Categ
             onChange={(e) => setDuration(e.target.value)}
           >
             <option value="all">{d.ui.allDurations}</option>
-            {(["halfDay", "day", "twoDays"] as const).map((v) => (
+            {(["halfDay", "day", "twoDays", "threeDays"] as const).map((v) => (
               <option value={v} key={v}>
                 {d.ui[v]}
               </option>
@@ -409,6 +409,12 @@ export function TourPage({ locale, tour }: { locale: Locale; tour: TourRecord })
   const text = d.tours[tour.id];
   if (!text) return null;
   const media = tourMedia[tour.id];
+  const dayLabels: string[] =
+    tour.duration === "twoDays"
+      ? [d.ui.day1, d.ui.day2]
+      : tour.duration === "threeDays"
+        ? [d.ui.day1, d.ui.day2, d.ui.day3]
+        : [];
   const related = tours.filter((t) => t.category === tour.category && t.id !== tour.id).slice(0, 3);
   return (
     <>
@@ -486,7 +492,7 @@ export function TourPage({ locale, tour }: { locale: Locale; tour: TourRecord })
                 <div className="itinerary-step" key={step}>
                   <span>{String(i + 1).padStart(2, "0")}</span>
                   <div>
-                    {tour.duration === "twoDays" && <h3>{i === 0 ? d.ui.day1 : d.ui.day2}</h3>}
+                    {dayLabels[i] ? <h3>{dayLabels[i]}</h3> : null}
                     <p>{step}</p>
                   </div>
                 </div>
@@ -549,7 +555,14 @@ export function TourPage({ locale, tour }: { locale: Locale; tour: TourRecord })
               <>
                 <span className="price-number">S/ {tour.price}</span>
                 <span>{d.ui.perPerson}</span>
-                <p>{d.ui.minimum}</p>
+                {tour.priceBefore ? (
+                  <p className="price-before">
+                    {d.ui.before} <s>S/ {tour.priceBefore}</s>
+                  </p>
+                ) : null}
+                {tour.minimum ? (
+                  <p>{d.ui.minimum.replace("{count}", String(tour.minimum))}</p>
+                ) : null}
               </>
             ) : (
               <h3>{d.ui.onRequest}</h3>
@@ -717,6 +730,44 @@ export function ContactPage({ locale }: { locale: Locale }) {
           </div>
         </div>
         <BookingForm locale={locale} subject={d.ui.contactSubject} />
+      </section>
+      <CTABand locale={locale} />
+    </>
+  );
+}
+export function LegalPage({ locale }: { locale: Locale }) {
+  const d = dictionary(locale);
+  const legal = d.legal;
+  return (
+    <>
+      <PageIntro
+        locale={locale}
+        title={legal.title}
+        description={legal.intro}
+        eyebrow={legal.eyebrow}
+      />
+      <section className="container-wide legal-page">
+        <p className="legal-updated">{legal.updated}</p>
+        {legal.sections.map((section, i) => (
+          <article className="legal-section" key={section.title}>
+            <span className="legal-index">{String(i + 1).padStart(2, "0")}</span>
+            <div>
+              <h2>{section.title}</h2>
+              {section.body.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
+          </article>
+        ))}
+        <section className="legal-contact">
+          <h2>{d.ui.contact}</h2>
+          <p>{contact.address}</p>
+          <p>
+            <a href={`mailto:${contact.email}`}>{contact.email}</a>
+            {" · "}
+            <a href={`tel:${contact.phone.replace(/\s/g, "")}`}>{contact.phone}</a>
+          </p>
+        </section>
       </section>
       <CTABand locale={locale} />
     </>

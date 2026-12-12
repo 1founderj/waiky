@@ -12,7 +12,7 @@
     "consult": "Per WhatsApp anfragen",
     "availability": "Verfügbarkeit anfragen",
     "perPerson": "pro Person",
-    "minimum": "Mindestens 4 Reisende",
+    "minimum": "Mindestens {count} Reisende",
     "onRequest": "Preis anfragen",
     "search": "Erlebnisse suchen",
     "all": "Alle Erlebnisse",
@@ -76,7 +76,11 @@
     "gallery": "Galerie",
     "video": "Video",
     "pauseVideo": "Video anhalten",
-    "playVideo": "Video abspielen"
+    "playVideo": "Video abspielen",
+    "threeDays": "3 Tage / 2 Nächte",
+    "day3": "Tag 3",
+    "before": "statt",
+    "legal": "Rechtliches"
   },
   "pages": {
     "home": {
@@ -108,17 +112,17 @@
     "montana": {
       "name": "Trekking & Berge",
       "title": "Zwischen Vulkanen und Gipfeln",
-      "description": "Besteigungen von Misti, Chachani und weiteren Bergen rund um Arequipa."
+      "description": "Besteigungen von Misti, Chachani, Ubinas und anderen Bergen um Arequipa."
     },
     "aventura": {
       "name": "Abenteuer",
       "title": "Arequipa anders erleben",
-      "description": "Rafting, Mountainbiken und Klettern in den Landschaften Arequipas."
+      "description": "Rafting, Mountainbike, Klettern, Quad und Sandboarding in der Landschaft von Arequipa."
     },
     "cultura": {
       "name": "Kultur & Natur",
       "title": "Landschaften erzählen Geschichten",
-      "description": "Entdecken Sie die Sillar-Route und die Laguna de Salinas."
+      "description": "Das Colca-Tal, die Sillar-Route und die Laguna de Salinas: Landschaft, Dörfer und Natur."
     }
   },
   "tours": {
@@ -170,10 +174,10 @@
       "name": "Misti · Tagestour",
       "description": "Ein nächtlicher Aufstieg auf den Vulkan Misti (5.825 m), das Wahrzeichen von Arequipa – Abfahrt am Vorabend, Transfer im 4x4 und spezialisierter Hochgebirgsführer.",
       "itinerary": [
-        "Abholung um 22:00 Uhr am Vorabend im Hotel oder am vereinbarten Treffpunkt. Transfer im 4x4 über die Nordroute – Aguada Blanca bis auf rund 4.300 m.",
-        "Ausrüstungskontrolle und Sicherheitseinweisung. Gleichmäßiger nächtlicher Aufstieg über vulkanisches Gelände, mit Trink- und Erholungspausen.",
-        "Nach 6 bis 7 Stunden Aufstieg der Gipfel des Misti, mit Blick auf Arequipa und die Vulkane Chachani und Pichu Pichu.",
-        "Abstieg von 4 bis 5 Stunden auf derselben Route und Rückfahrt im 4x4 nach Arequipa."
+        "Abholung um 22:00 Uhr am Vorabend im Hotel oder am vereinbarten Treffpunkt. Transfer im 4x4 über die Nordroute – Aguada Blanca, etwa 2 Stunden, bis auf 4.230 m.",
+        "Ausrüstungskontrolle und Sicherheitseinweisung. Aufstieg von etwa 3 Stunden zum Basislager auf 4.700 m und ein Coca-Tee vor dem Gipfel.",
+        "Nächtlicher, gleichmäßiger Aufstieg von etwa 6 Stunden über Vulkangelände zum Gipfel des Misti (5.825 m), mit Blick auf Arequipa und die Vulkane Chachani und Pichu Pichu.",
+        "Abstieg von etwa 3 Stunden zum Basislager, Pause zum Essen und Ausruhen und 2 weitere Stunden bis zum Fahrzeug. Rückfahrt nach Arequipa mit Ankunft gegen 18:00 Uhr."
       ],
       "includes": [
         "Spezialisierter Hochgebirgsführer",
@@ -239,10 +243,10 @@
       "name": "Chachani · 1 Tag",
       "description": "Ein eintägiger Aufstieg auf den Nevado Chachani (6.075 m) – eine Möglichkeit, mit 4x4-Zufahrt und spezialisiertem Guide einen Gipfel über 6.000 Meter zu erreichen.",
       "itinerary": [
-        "Abholung im Hotel oder am vereinbarten Treffpunkt und Transfer im 4x4 über Bergpisten bis auf rund 5.000 m.",
-        "Ausrüstungskontrolle und Sicherheitseinweisung. Gleichmäßiger Aufstieg über sandiges und steiniges Gelände, je nach Saison mit Schnee- oder Eispassagen.",
-        "Nach 5 bis 6 Stunden Aufstieg der Gipfel des Chachani, mit Blick auf die Vulkane und Berge rund um Arequipa.",
-        "Abstieg von 3 bis 4 Stunden auf derselben Route und Rückfahrt im 4x4 nach Arequipa."
+        "Abholung um Mitternacht im Hotel oder am vereinbarten Treffpunkt und Transfer im 4x4 über Bergpisten bis auf etwa 5.000 m, nach rund 3 Stunden Fahrt.",
+        "Ausrüstungskontrolle und Sicherheitseinweisung. Aufstieg von etwa 2 Stunden zum Basislager auf 5.200 m, mit einem Coca-Tee vor dem Weitergehen.",
+        "Aufstieg von etwa 6 Stunden über sandiges und steiniges Gelände, je nach Saison mit Schnee- oder Eispassagen, zum Gipfel des Chachani (6.075 m), mit Blick auf Misti, Pichu Pichu, Ampato und das Reservat Aguada Blanca.",
+        "Abstieg von etwa 3 Stunden zum Basislager, Pause zum Essen und Ausruhen und 2 weitere Stunden bis zum Fahrzeug. Rückfahrt nach Arequipa mit Ankunft gegen 18:00 Uhr."
       ],
       "includes": [
         "Spezialisierter Hochgebirgsführer",
@@ -445,18 +449,18 @@
       "name": "Nevado Coropuna",
       "description": "Eine Hochgebirgsexpedition auf den Nevado Coropuna (6.425 m), eine der großen Herausforderungen im Süden Perus, für Bergsteiger mit Höhenerfahrung.",
       "itinerary": [
-        "Abholung gegen 2:00 Uhr und Fahrt im 4x4 zum Zugangsgebiet. Zustieg zu Fuß zum Hochlager, Zeltaufbau und Einweisung des Guides für den Gipfeltag.",
-        "Aufbruch vor Tagesanbruch und 6 bis 8 Stunden Aufstieg durch Hochgebirgsgelände, je nach Bedingungen über Schnee oder Gletscher. Abstieg zum Lager und Rückfahrt nach Arequipa."
+        "Abholung um 2:00 Uhr und Fahrt von etwa 294 km im 4x4 durch die Wüsten des Südens, mit Frühstückshalt in Aplao und weiter über Chuquibamba. Von dort geht es über die Hochebene bis zum Ende der Piste am Fuß des Coropuna. Zustieg von etwa 2 Stunden zum Hochlager, Zeltaufbau, Abendessen und Einweisung durch den Guide.",
+        "Abfahrt um Mitternacht, Frühstück und Aufstieg von 6 bis 8 Stunden über Schnee oder Gletscher zum Gipfel auf 6.425 m. Abstieg von 3 bis 4 Stunden zum Lager und Rückfahrt nach Arequipa mit Ankunft im Morgengrauen."
       ],
       "includes": [
         "Spezialisierter Hochgebirgsführer",
-        "Privater 4x4-Transfer ab und bis Arequipa",
-        "Technik- und Sicherheitsbriefing vor der Expedition",
+        "Privater 4x4-Transport von und nach Arequipa",
+        "Technisches und Sicherheits-Briefing vor der Expedition",
         "Campingausrüstung: Zelte und Isomatten",
         "Kochausrüstung",
-        "1 Mittagessen, 1 Abendessen und 1 Frühstück",
-        "Steigeisen, Eispickel und Sicherungsseil, wenn die Route es erfordert",
-        "Notfallsauerstoff",
+        "1 Abendessen und 1 Frühstück im Lager",
+        "Steigeisen, Eispickel, Gurt und Sicherheitsseil",
+        "Notfall-Sauerstoff",
         "Erste-Hilfe-Set",
         "Kommunikationsausrüstung"
       ],
@@ -615,29 +619,54 @@
     },
     "ruta-del-sillar": {
       "name": "Sillar-Route",
-      "description": "Entdecken Sie den Vulkanstein, der Arequipa prägt, und die Arbeit der Steinmetze in den Steinbrüchen und der Culebrillas-Schlucht.",
+      "description": "Ein halber Tag in Cerro Colorado, um den Vulkangestein kennenzulernen, das Arequipa seine Identität gibt: die Steinbrüche von Añashuayco, die Arbeit der Alarife-Steinmetze und die Schlucht von Culebrillas.",
       "itinerary": [
-        "Besuch im Steinbruch mit Vorführung der Steinmetze.",
-        "Etwa 20 Minuten Wanderung in Culebrillas mit Petroglyphen und Apacheta-Steinhaufen. Rückkehr in die Stadt."
+        "Abholung im Hotel in der Altstadt oder im Büro und Abfahrt zu den Steinbrüchen von Añashuayco im Bezirk Cerro Colorado, weniger als eine Stunde von der Stadt entfernt. Besuch des Steinbruchs und Vorführung der Arbeit der Alarife.",
+        "Spaziergang von etwa 20 Minuten durch die Schlucht von Culebrillas, zwischen Petroglyphen, Apachetas und Sillar-Wänden. Halt am Aussichtspunkt der Vulkane und Rückkehr in die Stadt."
       ],
-      "includes": [],
-      "excludes": ["Eintrittsgelder und zusätzliche Ausgaben"],
+      "includes": [
+        "Touristentransport",
+        "Professioneller Reiseleiter",
+        "Abholung im Hotel (Altstadt)"
+      ],
+      "excludes": ["Eintritte und zusätzliche Ausgaben"],
       "bring": [
-        "Bequeme Wanderkleidung",
-        "Wasser und kleiner Rucksack",
-        "Sonnenschutz und Sonnenbrille",
+        "Bequeme Kleidung zum Gehen",
+        "Wasser und ein kleiner Rucksack",
+        "Sonnencreme und Sonnenbrille",
         "Insektenschutz"
       ],
-      "note": ""
+      "note": "Abfahrten um 9:00 und 14:00 Uhr. Der Spaziergang durch Culebrillas ist kurz, aber der Boden ist Sand und Fels."
     },
     "laguna-de-salinas": {
       "name": "Laguna de Salinas",
-      "description": "Ein Salzsee im Hochland zwischen Bergen und Vulkanen. Die beschriebene Route umfasst Aussichtspunkte bei Chiguata und Landschaften mit Yareta, Tola und Queñua-Bäumen.",
-      "itinerary": [],
-      "includes": [],
-      "excludes": [],
-      "bring": [],
-      "note": ""
+      "description": "Ein Tag im Nationalreservat Salinas und Aguada Blanca: der Vulkan-Aussichtspunkt, das Dorf Chiguata, die Salzpfanne Salar de Moche, die Lagune von Salinas mit ihren Flamingos und der Mini-Vulkan Lojen.",
+      "itinerary": [
+        "Abfahrt um 6:00 Uhr vom Hotel in der Altstadt. Erster Halt am Aussichtspunkt der Vulkane mit Blick auf Misti, Chachani und Pichu Pichu, dann im Dorf Chiguata mit Kolonialarchitektur und Terrassenfeldern.",
+        "Weiter über die Salzpfanne Salar de Moche mit ihren weißen Landschaften und zur Lagune von Salinas, einem saisonalen Hochgebirgssee, an dem Flamingos, Vikunjas und Alpakas zu sehen sind.",
+        "Besuch des Mini-Vulkans Lojen mit geothermalen Formationen und Quellen und Zeit für die Thermalquellen. Rückkehr nach Arequipa mit Ankunft gegen 17:30 Uhr."
+      ],
+      "includes": [
+        "Touristentransport",
+        "Professioneller Reiseleiter",
+        "Sauerstoffflasche",
+        "Abholung im Hotel (nur Altstadt)"
+      ],
+      "excludes": [
+        "Verpflegung",
+        "Eintritt zu Reservat und Thermalquellen (S/ 16 pro Person)",
+        "Optionale Aktivitäten",
+        "Persönliche Ausgaben"
+      ],
+      "bring": [
+        "Kleidung in Schichten",
+        "Sonnencreme, Sonnenbrille und Mütze",
+        "Wasser (mindestens 1 L)",
+        "Bequeme Schuhe",
+        "Badekleidung und Handtuch für die Thermalquellen",
+        "Bargeld für die Eintritte"
+      ],
+      "note": "Die Lagune ist saisonal und Flamingosichtungen hängen von der Jahreszeit ab. Die Route liegt zwischen 3.800 und 4.300 m; eine vorherige Akklimatisierung wird empfohlen."
     },
     "rafting-rio-chili": {
       "name": "Rafting · Río Chili",
@@ -709,6 +738,267 @@
         "Insektenschutz und lange Sportkleidung"
       ],
       "note": ""
+    },
+    "colca-1-dia": {
+      "name": "Colca-Schlucht · 1 Tag",
+      "description": "Die klassische Route durch die Colca-Schlucht an einem Tag: der Condor-Kreuz, die Dörfer Yanque und Maca, die Aussichtspunkte Antahuilque und Choquetico und die Thermalquellen von Chacapi, mit sehr früher Abfahrt in Arequipa.",
+      "itinerary": [
+        "Abholung um 3:00 Uhr am Plaza de Armas oder im Hotel in der Altstadt, dann Abfahrt nach Chivay, etwa 3 Stunden Fahrt. Frühstück in Chivay und weiter zum Aussichtspunkt Cruz del Cóndor, 41 km vom Dorf entfernt.",
+        "Am Condor-Kreuz zeigt sich die Tiefe der Schlucht und fast immer der Flug der Kondore. Auf der Rückfahrt werden die Dörfer Pinchollo und Maca besucht, die Aussichtspunkte von Antahuilque mit dem Panoramablick auf die Terrassen und Choquetico mit seinen hängenden Gräbern und Steinmodellen.",
+        "Halt an den Thermalquellen von Chacapi und Mittagessen in Chivay. Auf der Rückfahrt kurze Stopps am Mirador de los Andes (Patapampa), in Toqra und im Nationalreservat Pampa Cañahuas, wo Vikunjas in ihrem natürlichen Lebensraum zu sehen sind.",
+        "Ankunft in Arequipa um 18:30 Uhr."
+      ],
+      "includes": [
+        "Touristentransport",
+        "Frühstück in Chivay",
+        "Offizieller zweisprachiger Reiseleiter"
+      ],
+      "excludes": [
+        "Touristenticket für die Schlucht (S/ 70 Ausländer, S/ 40 Lateinamerikaner, S/ 20 Peruaner, S/ 5 Schüler)",
+        "Eintritt zu den Thermalquellen (etwa S/ 15)",
+        "Mittagessen",
+        "Persönliche Ausgaben"
+      ],
+      "bring": [
+        "Warme Schichten und Windjacke",
+        "Sonnencreme, Sonnenbrille und Mütze",
+        "Wasser und Snacks",
+        "Bargeld für die Eintritte",
+        "Geladene Kamera oder Handy"
+      ],
+      "note": "Der höchste Punkt der Route ist Patapampa mit rund 4.800 m. Touristenticket und Eintritte werden separat in bar bezahlt. Kondorsichtungen hängen von Wetter und Jahreszeit ab."
+    },
+    "colca-convencional-2-dias": {
+      "name": "Colca traditionell · 2 Tage",
+      "description": "Zwei entspannte Tage im Colca-Tal: Chivay und seine Thermalquellen, die Folklore-Show, der Condor-Kreuz und die Dörfer Yanque, Maca und Choquetico, mit Übernachtung in Chivay.",
+      "itinerary": [
+        "Abholung zwischen 7:00 und 7:30 Uhr im Hotel in der Altstadt oder am Plaza de Armas. Unterwegs Stopps in Pampas Cañahuas, Patahuasi, Toqra und Patapampa. Ankunft in Chivay am Mittag, Einchecken im Hotel und Mittagessen. Am Nachmittag die Thermalquellen von Chacapi und zurück nach Chivay zur Folklore-Show. Abendessen und Übernachtung.",
+        "Frühstück um 6:00 Uhr und Abfahrt zum Condor-Kreuz, mit Halt in Yanque für die typischen Tänze und die Kolonialkirche. Gegen 8:00 Uhr wird der Condor-Kreuz erreicht, wo sich die Schlucht (1.200 m tief von diesem Punkt aus) und der Flug der Kondore zeigen; optionaler 40-minütiger Spaziergang am Rand. Auf der Rückfahrt Stopps in Antahuilque, Choquetico und Maca. Mittagessen in Chivay und Rückfahrt nach Arequipa mit Ankunft gegen 17:00 Uhr."
+      ],
+      "includes": [
+        "Privater Touristentransport",
+        "Offizieller zweisprachiger Reiseleiter",
+        "Eine Übernachtung in Chivay",
+        "Frühstück",
+        "Folklore-Show"
+      ],
+      "excludes": [
+        "Touristenticket für die Schlucht",
+        "Eintritt zu den Thermalquellen (S/ 15)",
+        "Zwei Mittagessen",
+        "Ein Abendessen",
+        "Persönliche Ausgaben"
+      ],
+      "bring": [
+        "Warme Schichten",
+        "Sonnencreme und Mütze",
+        "Badekleidung und Handtuch",
+        "Wasser",
+        "Bargeld für Eintritte und Mahlzeiten"
+      ],
+      "note": "Die Unterkunft ist ein Hotel der einfachen Kategorie in Chivay; höhere Kategorien sind gegen Aufpreis möglich. Das Abendessen am ersten Abend und die Mittagessen sind nicht inbegriffen."
+    },
+    "colca-trekking-2-dias": {
+      "name": "Colca-Trekking · 2 Tage",
+      "description": "Der Abstieg in die Colca-Schlucht: vom Condor-Kreuz nach San Juan de Chuccho und zur Oase Sangalle, mit Übernachtung in Bungalows und Aufstieg im Morgengrauen nach Cabanaconde.",
+      "itinerary": [
+        "Abholung zwischen 3:00 und 3:30 Uhr im Hotel und Abfahrt nach Chivay (3 Stunden), Frühstück unterwegs. Eine weitere Stunde zum Condor-Kreuz, wo etwa 40 Minuten der Kondorbeobachtung gewidmet sind, dann 20 Minuten mit dem Bus zum Beginn der Wanderung. Abstieg von etwa 4 Stunden von 3.300 m bis auf den Grund der Schlucht auf 2.100 m, mit Mittagessen in San Juan de Chuccho. Am Nachmittag 3 weitere Stunden zu Fuß über Cosñirhua und Malata zur Oase Sangalle (1.900 m). Abendessen und Übernachtung in Bungalows.",
+        "Abfahrt um 4:30 Uhr und Aufstieg von etwa 3 Stunden nach Cabanaconde. Frühstück und Rückfahrt, mit Stopps an der Kirche von Maca, den Thermalquellen von Chacapi und Mittagessen in Chivay. Zurück nach Arequipa über den Mirador de los Volcanes und das Reservat Pampa Cañahuas, Ankunft gegen 18:00 Uhr."
+      ],
+      "includes": [
+        "Hin- und Rückfahrt mit Touristenverkehr",
+        "Trekking-Reiseleiter",
+        "Verpflegung für 2 Tage (2 Frühstücke, 1 Mittagessen, 1 Abendessen)",
+        "Eine Übernachtung in Bungalows",
+        "Transfer vom Hotel"
+      ],
+      "excludes": [
+        "Eintritte für Tal und Thermalquellen",
+        "Letztes Mittagessen in Chivay",
+        "Zusätzliche Ausgaben"
+      ],
+      "bring": [
+        "Trekkingstiefel",
+        "Warme Schichten und Windjacke",
+        "Wasser (2 bis 3 L pro Person)",
+        "Energie-Snacks",
+        "Stirnlampe",
+        "Sonnencreme und Mütze",
+        "Badekleidung und Handtuch",
+        "Bargeld"
+      ],
+      "note": "Anspruchsvolle Wanderung: lange Abstiege und ein Aufstieg in der Frühe. Wer müde wird, kann im Tal Maultiere mieten. Die Unterkunft in San Juan de Chuccho und Sangalle ist einfach, mit Gemeinschaftsbad."
+    },
+    "colca-trekking-3-dias": {
+      "name": "Colca-Trekking · 3 Tage",
+      "description": "Drei Tage in der Colca-Schlucht, mit mehr Zeit für die Landschaft: Condor-Kreuz, San Juan de Chuccho, die Ruinen von Cosñirhua, Malata und die Oase Sangalle.",
+      "itinerary": [
+        "Abholung zwischen 3:00 und 3:30 Uhr in Arequipa und Fahrt von etwa 3 1/2 Stunden nach Chivay, mit Frühstück. Etwa 40 Minuten am Condor-Kreuz und 20 weitere Minuten mit dem Bus zum Beginn des Abstiegs. Abstieg von 3 1/2 Stunden von 3.300 m auf 2.100 m. Mittagessen, Abendessen und Übernachtung in San Juan de Chuccho, in einfachen Zimmern und tropischem Klima.",
+        "Frühstück um 8:00 Uhr und Wanderung nach Cosñirhua, mit präinkaischen Ruinen in der Umgebung, und Malata mit seiner alten Kirche im spanischen Stil. Abstieg zum tiefsten Punkt der Route, dem Dorf Sangalle auf 1.900 m. Abendessen und Übernachtung in Bungalows.",
+        "Abfahrt um 5:00 Uhr und Aufstieg von etwa 3 Stunden nach Cabanaconde, Frühstück bei der Ankunft. Transfer nach Chivay, Halt an den Thermalquellen gegen Mittag und typisches Mittagessen. Rückfahrt nach Arequipa durch das Nationalreservat und Pampa Cañahuas, Ankunft gegen 17:30 Uhr."
+      ],
+      "includes": [
+        "Hin- und Rückfahrt im privaten Bus",
+        "Verpflegung für 3 Tage (3 Frühstücke, 2 Mittagessen, 2 Abendessen)",
+        "Trekking-Reiseleiter",
+        "Zwei Nächte in rustikalen Hütten"
+      ],
+      "excludes": [
+        "Eintrittsticket für die Schlucht (S/ 70)",
+        "Eintritt zu den Thermalquellen (etwa S/ 15, optional)",
+        "Letztes Mittagessen in Chivay",
+        "Zusätzliche Ausgaben"
+      ],
+      "bring": [
+        "Trekkingstiefel",
+        "Warme Schichten",
+        "Wasser (2 bis 3 L pro Person)",
+        "Snacks",
+        "Stirnlampe",
+        "Sonnencreme",
+        "Badekleidung und Handtuch",
+        "Bargeld"
+      ],
+      "note": "Die Route kombiniert Abstieg, Flachpassagen und Anstieg, mit Höhen von fast 5.000 m während des Transfers. Bei Bedarf können Maultiere gemietet werden. Beide Nächte sind in rustikalen Unterkünften."
+    },
+    "campina-arequipa": {
+      "name": "Arequipa-Umland",
+      "description": "Ein halber Tag durch das Umland von Arequipa: Yanahuara und seine Arkaden, der Aussichtspunkt Cristo Blanco, die Mühle von Sabandía und die Terrassen von Yumina, im Panoramabus und mit Reiseleiter.",
+      "itinerary": [
+        "Abholung im Hotel oder im Büro und Abfahrt im Panoramabus. Erster Halt in der Textilfabrik Michael mit ihrem kleinen Zoo, dann über die Brücke Chilina ins Tal von Carmen Alto mit Blick auf die drei Vulkane.",
+        "Besuch des Platzes, der Kirche und der Arkaden von Yanahuara sowie der Eisenbrücke von Arequipa. Auffahrt zum Aussichtspunkt Cristo Blanco mit 360°-Blick über die Stadt. Die Abfahrt um 11:00 Uhr enthält einen Halt in einem typischen Restaurant von Arequipa.",
+        "Weiter zur Mühle von Sabandía, wo Aktivitäten wie Reiten oder Quadfahren möglich sind, und zu den jahrhundertealten Terrassen von Yumina. Rückkehr nach Arequipa."
+      ],
+      "includes": ["Transport im Panoramabus", "Reiseleitung"],
+      "excludes": [
+        "Eintritte zur Mühle von Sabandía (S/ 10) und zum Aussichtspunkt Cristo Blanco (S/ 1.50), optional",
+        "Mittagessen und optionale Aktivitäten",
+        "Persönliche Ausgaben"
+      ],
+      "bring": ["Hut oder Kappe", "Sonnencreme und Insektenschutz", "Wasser", "Bargeld"],
+      "note": "Es gibt drei Abfahrten: 9:00 Uhr und 14:00 Uhr (4-Stunden-Tour) sowie 11:00 Uhr (5-Stunden-Tour mit Gastronomie). Eintritte und Mittagessen werden separat bezahlt."
+    },
+    "catarata-de-pillones": {
+      "name": "Wasserfall Pillones",
+      "description": "Ein Tag zwischen Wasser und Stein auf der Route Pillones: der Wasserfall, der Felsenwald von Puruña und der alte Bahnhof Pampa de Arrieros, auf etwa 4.000 m Höhe.",
+      "itinerary": [
+        "Abholung zwischen 6:00 und 6:30 Uhr im Hotel und Fahrt von etwa 2 Stunden zum Beginn der Wanderung, mit Halt in Pampa de Arrieros, dem alten Stadttor für Reisende der Eisenbahn.",
+        "Abstieg von etwa 30 Minuten auf einem steinigen Pfad am Fluss entlang bis zum Wasserfall von Pillones auf 4.000 m. Etwa 45 Minuten vor Ort für Fotos aus verschiedenen Winkeln.",
+        "Um 12:30 Uhr geht es weiter zum Felsenwald von Puruña mit Formationen aus Vulkangestein. Mittagessen in Imata auf Basis von Forelle oder Alpaka-Chicharrón, auf eigene Kosten. Rückkehr nach Arequipa mit Ankunft gegen 16:00 Uhr."
+      ],
+      "includes": ["Touristentransport", "Reiseleitung", "Abholung im Hotel (Stadtzentrum)"],
+      "excludes": ["Eintritt zum Ausflugsziel (S/ 10)", "Verpflegung", "Persönliche Ausgaben"],
+      "bring": [
+        "Warme Kleidung: auf 4.000 m ist es kalt",
+        "Schuhe mit guter Sohle",
+        "Wasser",
+        "Sonnencreme und Mütze",
+        "Bargeld für Eintritt und Mittagessen"
+      ],
+      "note": "Der Abstieg ist kurz, aber steinig; rutschfestes Schuhwerk wird empfohlen. Das Mittagessen in Imata ist nicht inbegriffen."
+    },
+    "valle-de-majes": {
+      "name": "Majes-Tal",
+      "description": "Ein ganzer Tag im Tal des Flusses Majes: die Petroglyphen von Toro Muerto, die Dinosaurierspuren von Querulpa, das Bad Chancharay und ein Weingut für Pisco und Wein.",
+      "itinerary": [
+        "Abfahrt um 5:00 Uhr vom Plaza de Armas und von Hotels in der Altstadt, mit Frühstückshalt in Alto de Pedregal. Einfahrt ins Tal von Majes zwischen Schluchten und Weinbergen, der Fluss begleitet die Route.",
+        "Gegen 8:30 Uhr Besuch der Petroglyphen von Toro Muerto, der größten Petroglyphenstätte der Welt, und des traditionellen Dorfes Corire. Im Park von Querulpa sind versteinerte Dinosaurierspuren, lebensgroße Nachbildungen und ein kleines Museum mit fossilen Knochen zu sehen.",
+        "Halt im Bad von Chancharay mit etwa einer Stunde für Pool und Landschaft. Mittagessen in Aplao, mit der Möglichkeit, Flussgarnelen zu probieren, das Wahrzeichen der Region. Am Nachmittag die Hängebrücke von Quiscay und die Felsformation namens Christusprofil.",
+        "Um 17:00 Uhr Besuch eines Weinguts im Tal mit Erklärung der Pisco- und Weinherstellung und Verkostung. Rückkehr nach Arequipa mit Ankunft gegen 20:00 Uhr."
+      ],
+      "includes": ["Touristentransport", "Offizieller Reiseleiter"],
+      "excludes": [
+        "Frühstück",
+        "Mittagessen",
+        "Eintritt Toro Muerto (S/ 7)",
+        "Eintritt Chancharay (S/ 5)",
+        "Eintritt Weingut (S/ 5)",
+        "Persönliche Ausgaben"
+      ],
+      "bring": [
+        "Hut und Sonnencreme",
+        "Insektenschutz",
+        "Wasser",
+        "Badekleidung und Handtuch für Chancharay",
+        "Bargeld für die Eintritte"
+      ],
+      "note": "Flussgarnelen sind während der Schonzeit von Januar bis März nicht erhältlich. Die Eintritte werden an jedem Ort in bar bezahlt."
+    },
+    "cuatrimotos-parque-de-las-rocas": {
+      "name": "Quad · Felsenpark",
+      "description": "Dreieinhalb Stunden Quad-Tour durch den ökologischen Felsenpark, mit 14 km Wüste, Sand und Vulkangestein direkt vor den Toren Arequipas.",
+      "itinerary": [
+        "Abholung im Hotel oder im Büro und Transfer zum ökologischen Felsenpark. Übergabe der Ausrüstung und Sicherheitsbriefing mit dem Guide.",
+        "Erste Übungsrunde im offenen Gelände und dann auf den 14-km-Rundkurs zwischen Sand, Stein und großen Vulkanfelsen, mit Fotostopps.",
+        "Rückkehr zum Startpunkt, Rückgabe der Ausrüstung und Transfer zurück in die Stadt. Gesamtdauer: 3 Stunden 30 Minuten."
+      ],
+      "includes": [
+        "Hin- und Rücktransfer",
+        "Guide",
+        "Quad, Helm und Handschuhe",
+        "Eintritt in den ökologischen Felsenpark"
+      ],
+      "excludes": ["Unfallversicherung", "Wasser und Snacks", "Persönliche Ausgaben"],
+      "bring": [
+        "Bequeme Kleidung",
+        "Geschlossene Turnschuhe",
+        "Sonnenbrille",
+        "Sonnencreme",
+        "Halstuch oder Buff gegen den Staub",
+        "Wasser"
+      ],
+      "note": "Das Quad wird ab 16 Jahren allein gefahren. Minderjährige müssen von einem Erwachsenen begleitet werden, der seinen Preis zahlt. Höchstgewicht: 150 kg. Abfahrten um 8:00, 11:00 und 14:30 Uhr."
+    },
+    "sandboarding-la-joya": {
+      "name": "Sandboarding · La-Joya-Dünen",
+      "description": "Ein Nachmittag in den Dünen von La Joya, mitten in der Wüste von Arequipa: Abfahrten auf dem Sandboard und Sonnenuntergang zwischen Sand und Vulkanen.",
+      "itinerary": [
+        "Abfahrt um 13:00 Uhr in Arequipa zu den Dünen von La Joya, in einer Wüstenlandschaft mit weitem Naturpanorama.",
+        "Bei der Ankunft Sandboarding-Session mit Ausrüstung und Anleitung des Guides, mit Zeit für weitere Abfahrten.",
+        "Sonnenuntergang über den Dünen mit den goldenen und orangefarbenen Tönen der Wüste. Rückkehr nach Arequipa mit Ankunft gegen 19:00 Uhr."
+      ],
+      "includes": ["Hin- und Rückfahrt mit Touristenverkehr", "Guide", "Sandboard"],
+      "excludes": ["Verpflegung", "Unfallversicherung", "Persönliche Ausgaben", "Trinkgelder"],
+      "bring": [
+        "Bequeme Kleidung und Wechselkleidung",
+        "Geschlossene Turnschuhe",
+        "Sonnenbrille und Sonnencreme",
+        "Kappe",
+        "Wasser",
+        "Kamera"
+      ],
+      "note": "Die Abfahrten werden je nach Mindestteilnehmerzahl bestätigt."
+    },
+    "volcan-ubinas": {
+      "name": "Ubinas-Vulkan",
+      "description": "Ein ganzer Tag am aktivsten Vulkan Perus. Die Wanderung beginnt auf etwa 5.000 m und steigt durch Asche und Vulkangelände bis zum Kraterrand auf 5.430 m, mit Bergführer und Transport ab Arequipa.",
+      "itinerary": [
+        "Treffpunkt in unserem Büro in der Santa Marta 101 um 1:00 Uhr. Fahrt mit Touristenverkehr von etwa 3 Stunden 30 Minuten zum Beginn der Wanderung auf etwa 5.000 m.",
+        "Beginn des Aufstiegs über Vulkangelände aus Asche und Stein. Die Wanderung dauert 3 bis 4 Stunden, mit Trinkpausen; technische Erfahrung ist nicht nötig, aber eine gute Kondition.",
+        "Ankunft am Kraterrand des Ubinas (5.430 m), des aktivsten Vulkans des Landes. Zwanzig bis dreißig Minuten am Gipfel für Fotos und den Abstieg, je nach Wetter und Anweisung des Guides.",
+        "Abstieg von etwa 1 Stunde 30 Minuten zum Fahrzeug und Rückfahrt nach Arequipa mit voraussichtlicher Ankunft um 16:00 Uhr."
+      ],
+      "includes": ["Bergführer", "Hin- und Rückfahrt mit Touristenverkehr"],
+      "excludes": [
+        "Verpflegung und Getränke",
+        "Persönliche Bergausrüstung",
+        "Unfallversicherung",
+        "Persönliche Ausgaben",
+        "Trinkgelder"
+      ],
+      "bring": [
+        "Kleiner Rucksack, 20 bis 30 L",
+        "Mindestens 3 L Wasser pro Person",
+        "Energie-Snacks",
+        "Wind- und Regenschutzjacke",
+        "Thermoschichten",
+        "Handschuhe und Mütze",
+        "Trekkingstiefel",
+        "Sonnenbrille und Sonnencreme",
+        "Stirnlampe",
+        "Persönliche Medikamente"
+      ],
+      "note": "Für dieses Programm ist eine gute Akklimatisierung nötig. Der Preis gilt pro Person für eine Gruppe von 5 Teilnehmern."
     }
   },
   "content": {
@@ -742,5 +1032,67 @@
     "schoolAdvanceBody": "Wegen der hohen Nachfrage in den Schulferien empfehlen wir, mindestens 6 Monate im Voraus zu buchen.",
     "footerDesc": "Berge, Abenteuer und Kultur.\nAb Arequipa, Peru.",
     "mountainNote": "Klären Sie vor der Buchung die Vorbereitung und Programmbedingungen mit unserem Team."
+  },
+  "legal": {
+    "title": "Allgemeine Geschäftsbedingungen",
+    "eyebrow": "Rechtliche Hinweise",
+    "updated": "Letzte Aktualisierung: 12. Dezember 2026",
+    "intro": "Diese Bedingungen erklären, wie die Buchung bei Waiky Adventours abläuft und was Sie von dieser Website erwarten können. Mit der Anfrage eines Services akzeptieren Sie die hier beschriebenen Regeln.",
+    "sections": [
+      {
+        "title": "Wer wir sind",
+        "body": [
+          "Waiky Adventours ist eine Agentur für Abenteuerreisen mit Sitz in Calle Santa Marta 101, Cercado, Arequipa, Peru. Sie erreichen uns per E-Mail an waikyadventours@hotmail.com, telefonisch unter +51 974 748 986 und persönlich in unserem Büro."
+        ]
+      },
+      {
+        "title": "Nutzung der Website und Inhalte",
+        "body": [
+          "Die Informationen auf dieser Website sind beschreibend: sie stellen unsere Erlebnisse, Routen und Preisangaben vor. Sie sind kein verbindliches Angebot, bis wir Verfügbarkeit und Bedingungen schriftlich bestätigen.",
+          "Fotografien dienen der Illustration. Solange für eine Tour kein eigenes Material vorliegt, zeigen wir einen reservierten Platz anstelle eines nicht passenden Bildes."
+        ]
+      },
+      {
+        "title": "Anfragen, Buchungen und Zahlungen",
+        "body": [
+          "Das Formular auf der Website speichert keine Daten: es öffnet eine WhatsApp-Unterhaltung mit bereits formuliertem Text. Die Buchung wird je nach Programm mit Teil- oder Vollzahlung bestätigt und hängt von der Verfügbarkeit von Guides, Transport und Plätzen ab.",
+          "Zahlungsnachweis und Rechnungsdaten werden in derselben Unterhaltung angefordert."
+        ]
+      },
+      {
+        "title": "Preise, Steuern und Zahlungsmittel",
+        "body": [
+          "Die Preise gelten pro Person, in Soles und ohne Dezimalstellen, und umfassen das auf der jeweiligen Seite Beschriebene. Der Tarif ist netto: für die Rechnungsstellung kommen 18 % IGV hinzu.",
+          "Wir akzeptieren Visa und MasterCard, Yape sowie Überweisungen auf Konten bei BCP und Interbank. Die Zahlung im Büro in bar ist ebenfalls möglich. Preise können je nach Saison und Gruppengröße variieren; maßgeblich ist der bei der Buchung bestätigte Preis."
+        ]
+      },
+      {
+        "title": "Stornierungen und Erstattungen",
+        "body": [
+          "Bei einer Stornierung mit mehr als 24 Stunden Vorlauf werden 70 % des Betrags erstattet. Bei weniger als 12 Stunden oder bei Nichterscheinen besteht kein Erstattungsanspruch.",
+          "Für Coropuna-Programme gelten eigene Bedingungen: mehr als 48 Stunden Vorlauf, 50 % Erstattung; weniger als 24 Stunden, keine Erstattung. Bereits entstandene Kosten (Eintritte, beauftragter Transport, Genehmigungen) werden nicht erstattet."
+        ]
+      },
+      {
+        "title": "Änderungen wegen Wetter oder Sicherheit",
+        "body": [
+          "Routen können sich wegen Wetter, Wegezustand, Sicherheit oder äußerer Umstände ändern. In den Bergen ist das Erreichen des Gipfels nicht garantiert: der Guide kann den Aufstieg ändern oder abbrechen. Wird eine Abfahrt vor Beginn durch die Agentur abgesagt, bieten wir Umbuchung oder Rückerstattung des nicht erbrachten Betrags an."
+        ]
+      },
+      {
+        "title": "Risiken, Versicherung und Haftung",
+        "body": [
+          "Berg-, Fluss- und Abenteueraktivitäten bergen Risiken. Die Reisenden erklären, für das gewählte Programm körperlich geeignet zu sein, und folgen den Anweisungen des Guides.",
+          "Wir empfehlen eine Reise- und Unfallversicherung. Für verlorene persönliche Gegenstände sowie für Verzögerungen oder Umstände außerhalb unseres Einflussbereichs übernehmen wir keine Haftung."
+        ]
+      },
+      {
+        "title": "Personendaten und Kontakt",
+        "body": [
+          "Die im Formular eingegebenen Daten werden auf dieser Website nicht gespeichert: sie gehen ausschließlich an den von Ihnen geöffneten WhatsApp-Chat. Sie dienen der Beantwortung Ihrer Anfrage und der Organisation des Services gemäß dem peruanischen Gesetz Nr. 29733 zum Schutz personenbezogener Daten. Auskunft, Berichtigung oder Löschung können Sie unter waikyadventours@hotmail.com verlangen.",
+          "Für Beschwerden liegt im Büro ein Beschwerdebuch aus. Fragen zu diesen Bedingungen beantworten wir über dieselbe E-Mail-Adresse und Telefonnummer."
+        ]
+      }
+    ]
   }
 }

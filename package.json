@@ -11,7 +11,10 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "smoke": "node scripts/smoke-test.mjs",
+    "media:check": "node scripts/check-media.mjs",
+    "sitemap": "node scripts/generate-sitemap.ts"
   },
   "overrides": {
     "rolldown": "1.2.1",

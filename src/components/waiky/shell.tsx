@@ -2,7 +2,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { useRouterState } from "@tanstack/react-router";
 import { ArrowUpRight, Menu, X, MapPin, Mail, MessageCircle, Globe, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/waiky-logo.png.asset.json";
+import logoUrl from "@/assets/tours/waiky-logo.png?url";
 import { contact, getLocale, locales } from "@/data/site";
 import { dictionary } from "@/data/i18n";
 import { whatsappLink } from "@/data/whatsapp";
@@ -55,7 +55,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <header className="site-header">
         <div className="header-inner">
           <PageLink locale={locale} page="home" className="brand-logo">
-            <img src={logo.url} alt="Waiky Adventours" width="190" height="74" />
+            <img src={logoUrl} alt="Waiky Adventours" width="190" height="74" />
           </PageLink>
           <nav className="desktop-nav" aria-label={t.menu}>
             {nav.map((p) => (
@@ -154,7 +154,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <PageLink locale={locale} page="home">
               <img
                 className="footer-logo"
-                src={logo.url}
+                src={logoUrl}
                 alt="Waiky Adventours"
                 width="216"
                 height="85"
@@ -236,7 +236,12 @@ export function SiteShell({ children }: { children: ReactNode }) {
         </div>
         <div className="container-wide footer-bottom">
           <span>© 2026 Waiky Adventours. {t.copyright}</span>
-          <span>AREQUIPA · PERÚ</span>
+          <span className="footer-legal">
+            <PageLink locale={locale} page="legal">
+              {t.legal}
+            </PageLink>
+            <span>AREQUIPA · PERÚ</span>
+          </span>
         </div>
       </footer>
       <Button asChild size="icon" className="floating-whatsapp">

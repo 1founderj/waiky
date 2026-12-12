@@ -202,6 +202,7 @@ export function TourCard({
           {tour.price ? (
             <>
               <strong>S/ {tour.price}</strong> <small>{d.ui.perPerson}</small>
+              {tour.priceBefore ? <s className="price-before">S/ {tour.priceBefore}</s> : null}
             </>
           ) : (
             <small>{d.ui.onRequest}</small>
@@ -212,7 +213,9 @@ export function TourCard({
           <ArrowUpRight size={17} />
         </PageLink>
       </div>
-      {tour.minimum && <p className="minimum-text">{d.ui.minimum}</p>}
+      {tour.minimum ? (
+        <p className="minimum-text">{d.ui.minimum.replace("{count}", String(tour.minimum))}</p>
+      ) : null}
     </article>
   );
 }

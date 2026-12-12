@@ -17,20 +17,23 @@ export const categories: Category[] = ["montana", "aventura", "cultura"];
 export type TourRecord = {
   id: string;
   category: Category;
-  duration?: "day" | "twoDays" | "halfDay";
+  duration?: "day" | "twoDays" | "threeDays" | "halfDay";
   difficulty?: "easy" | "moderate" | "medium" | "demanding" | "technical";
   altitude?: number;
   price?: number;
+  priceBefore?: number;
   minimum?: number;
 };
 export const tours: TourRecord[] = [
+  // Montaña
   {
     id: "misti-aguada-blanca",
     category: "montana",
     duration: "twoDays",
     difficulty: "technical",
     altitude: 5825,
-    price: 400,
+    price: 380,
+    priceBefore: 400,
     minimum: 4,
   },
   {
@@ -39,6 +42,8 @@ export const tours: TourRecord[] = [
     duration: "day",
     difficulty: "demanding",
     altitude: 5825,
+    price: 380,
+    minimum: 4,
   },
   {
     id: "misti-chiguata",
@@ -55,6 +60,7 @@ export const tours: TourRecord[] = [
     difficulty: "demanding",
     altitude: 6075,
     price: 380,
+    priceBefore: 400,
     minimum: 4,
   },
   {
@@ -72,6 +78,8 @@ export const tours: TourRecord[] = [
     duration: "day",
     difficulty: "demanding",
     altitude: 5664,
+    price: 250,
+    minimum: 5,
   },
   {
     id: "pichu-pichu-simbral",
@@ -79,6 +87,8 @@ export const tours: TourRecord[] = [
     duration: "day",
     difficulty: "easy",
     altitude: 5664,
+    price: 250,
+    minimum: 5,
   },
   {
     id: "pichu-pichu-monte-blanco",
@@ -86,6 +96,8 @@ export const tours: TourRecord[] = [
     duration: "day",
     difficulty: "medium",
     altitude: 5550,
+    price: 250,
+    minimum: 5,
   },
   {
     id: "coropuna",
@@ -93,7 +105,8 @@ export const tours: TourRecord[] = [
     duration: "twoDays",
     difficulty: "technical",
     altitude: 6425,
-    price: 980,
+    price: 950,
+    priceBefore: 980,
     minimum: 4,
   },
   {
@@ -112,11 +125,113 @@ export const tours: TourRecord[] = [
   },
   // Mismi is a visit to the Carhuasanta headwaters: altitude is the highest point reached, not the summit.
   { id: "mismi", category: "montana", duration: "day", difficulty: "moderate", altitude: 5160 },
-  { id: "ruta-del-sillar", category: "cultura", duration: "halfDay" },
-  { id: "laguna-de-salinas", category: "cultura", duration: "day" },
-  { id: "rafting-rio-chili", category: "aventura", duration: "halfDay" },
-  { id: "bike-trail", category: "aventura", duration: "halfDay" },
-  { id: "escalada-en-roca", category: "aventura", duration: "halfDay" },
+  {
+    id: "volcan-ubinas",
+    category: "montana",
+    duration: "day",
+    difficulty: "moderate",
+    altitude: 5430,
+    price: 250,
+    minimum: 5,
+  },
+  // Aventura
+  {
+    id: "rafting-rio-chili",
+    category: "aventura",
+    duration: "halfDay",
+    price: 70,
+    priceBefore: 80,
+  },
+  {
+    id: "bike-trail",
+    category: "aventura",
+    duration: "halfDay",
+    price: 250,
+    minimum: 4,
+  },
+  {
+    id: "escalada-en-roca",
+    category: "aventura",
+    duration: "halfDay",
+    price: 120,
+  },
+  {
+    id: "cuatrimotos-parque-de-las-rocas",
+    category: "aventura",
+    duration: "halfDay",
+    difficulty: "easy",
+    price: 95,
+  },
+  {
+    id: "sandboarding-la-joya",
+    category: "aventura",
+    duration: "halfDay",
+    difficulty: "easy",
+    price: 160,
+    priceBefore: 180,
+  },
+  // Cultura y naturaleza
+  {
+    id: "ruta-del-sillar",
+    category: "cultura",
+    duration: "halfDay",
+    price: 45,
+  },
+  {
+    id: "laguna-de-salinas",
+    category: "cultura",
+    duration: "day",
+    price: 85,
+  },
+  {
+    id: "colca-1-dia",
+    category: "cultura",
+    duration: "day",
+    difficulty: "easy",
+    price: 85,
+  },
+  {
+    id: "colca-convencional-2-dias",
+    category: "cultura",
+    duration: "twoDays",
+    difficulty: "easy",
+    price: 180,
+  },
+  {
+    id: "colca-trekking-2-dias",
+    category: "cultura",
+    duration: "twoDays",
+    difficulty: "demanding",
+    price: 250,
+  },
+  {
+    id: "colca-trekking-3-dias",
+    category: "cultura",
+    duration: "threeDays",
+    difficulty: "demanding",
+    price: 350,
+  },
+  {
+    id: "campina-arequipa",
+    category: "cultura",
+    duration: "halfDay",
+    difficulty: "easy",
+    price: 45,
+  },
+  {
+    id: "catarata-de-pillones",
+    category: "cultura",
+    duration: "day",
+    difficulty: "easy",
+    price: 85,
+  },
+  {
+    id: "valle-de-majes",
+    category: "cultura",
+    duration: "day",
+    difficulty: "easy",
+    price: 80,
+  },
 ];
 export function findTour(id: string) {
   return tours.find((t) => t.id === id);

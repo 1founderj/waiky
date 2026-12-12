@@ -1,7 +1,8 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { findTour, getLocale } from "@/data/site";
-import { pageHead } from "@/data/seo";
+import { pageHead, tourHead } from "@/data/seo";
 import { dictionary } from "@/data/i18n";
+import { tourMedia } from "@/data/media";
 import { TourPage } from "@/components/waiky/pages";
 export const Route = createFileRoute("/$locale/tours/$tour")({
   loader: ({ params }) => {
@@ -12,9 +13,15 @@ export const Route = createFileRoute("/$locale/tours/$tour")({
   head: ({ params, loaderData }) => {
     const locale = getLocale(params.locale);
     const t = loaderData ? dictionary(locale).tours[loaderData.tour.id] : undefined;
-    return t
-      ? pageHead(locale, t.name, t.description, `/tours/${params.tour}`)
-      : pageHead(locale, dictionary(locale).ui.missing, "");
+    if (!t || !loaderData) return pageHead(locale, dictionary(locale).ui.missing, "");
+    const cover = tourMedia[loaderData.tour.id]?.cover?.url;
+    return tourHead({
+      locale,
+      tour: loaderData.tour,
+      name: t.name,
+      description: t.description,
+      ...(cover ? { image: cover } : {}),
+    });
   },
   component: Page,
 });

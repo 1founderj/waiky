@@ -15,6 +15,7 @@ import { Route as LocaleIndexRouteImport } from './routes/$locale.index'
 import { Route as LocaleContactoRouteImport } from './routes/$locale.contacto'
 import { Route as LocaleDestinosRouteImport } from './routes/$locale.destinos'
 import { Route as LocaleExperienciasRouteImport } from './routes/$locale.experiencias'
+import { Route as LocaleLegalRouteImport } from './routes/$locale.legal'
 import { Route as LocaleNosotrosRouteImport } from './routes/$locale.nosotros'
 import { Route as LocaleViajesEscolaresRouteImport } from './routes/$locale.viajes-escolares'
 import { Route as LocaleDestinosIndexRouteImport } from './routes/$locale.destinos.index'
@@ -51,6 +52,11 @@ const LocaleDestinosRoute = LocaleDestinosRouteImport.update({
 const LocaleExperienciasRoute = LocaleExperienciasRouteImport.update({
   id: '/experiencias',
   path: '/experiencias',
+  getParentRoute: () => LocaleRoute,
+} as any)
+const LocaleLegalRoute = LocaleLegalRouteImport.update({
+  id: '/legal',
+  path: '/legal',
   getParentRoute: () => LocaleRoute,
 } as any)
 const LocaleNosotrosRoute = LocaleNosotrosRouteImport.update({
@@ -97,6 +103,7 @@ export interface FileRoutesByFullPath {
   '/$locale/contacto': typeof LocaleContactoRoute
   '/$locale/destinos': typeof LocaleDestinosRouteWithChildren
   '/$locale/experiencias': typeof LocaleExperienciasRouteWithChildren
+  '/$locale/legal': typeof LocaleLegalRoute
   '/$locale/nosotros': typeof LocaleNosotrosRoute
   '/$locale/viajes-escolares': typeof LocaleViajesEscolaresRoute
   '/$locale/': typeof LocaleIndexRoute
@@ -109,6 +116,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$locale/contacto': typeof LocaleContactoRoute
+  '/$locale/legal': typeof LocaleLegalRoute
   '/$locale/nosotros': typeof LocaleNosotrosRoute
   '/$locale/viajes-escolares': typeof LocaleViajesEscolaresRoute
   '/$locale': typeof LocaleIndexRoute
@@ -125,6 +133,7 @@ export interface FileRoutesById {
   '/$locale/contacto': typeof LocaleContactoRoute
   '/$locale/destinos': typeof LocaleDestinosRouteWithChildren
   '/$locale/experiencias': typeof LocaleExperienciasRouteWithChildren
+  '/$locale/legal': typeof LocaleLegalRoute
   '/$locale/nosotros': typeof LocaleNosotrosRoute
   '/$locale/viajes-escolares': typeof LocaleViajesEscolaresRoute
   '/$locale/': typeof LocaleIndexRoute
@@ -142,6 +151,7 @@ export interface FileRouteTypes {
     | '/$locale/contacto'
     | '/$locale/destinos'
     | '/$locale/experiencias'
+    | '/$locale/legal'
     | '/$locale/nosotros'
     | '/$locale/viajes-escolares'
     | '/$locale/'
@@ -154,6 +164,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/$locale/contacto'
+    | '/$locale/legal'
     | '/$locale/nosotros'
     | '/$locale/viajes-escolares'
     | '/$locale'
@@ -169,6 +180,7 @@ export interface FileRouteTypes {
     | '/$locale/contacto'
     | '/$locale/destinos'
     | '/$locale/experiencias'
+    | '/$locale/legal'
     | '/$locale/nosotros'
     | '/$locale/viajes-escolares'
     | '/$locale/'
@@ -226,6 +238,13 @@ declare module '@tanstack/react-router' {
       path: '/experiencias'
       fullPath: '/$locale/experiencias'
       preLoaderRoute: typeof LocaleExperienciasRouteImport
+      parentRoute: typeof LocaleRoute
+    }
+    '/$locale/legal': {
+      id: '/$locale/legal'
+      path: '/legal'
+      fullPath: '/$locale/legal'
+      preLoaderRoute: typeof LocaleLegalRouteImport
       parentRoute: typeof LocaleRoute
     }
     '/$locale/nosotros': {
@@ -311,6 +330,7 @@ interface LocaleRouteChildren {
   LocaleContactoRoute: typeof LocaleContactoRoute
   LocaleDestinosRoute: typeof LocaleDestinosRouteWithChildren
   LocaleExperienciasRoute: typeof LocaleExperienciasRouteWithChildren
+  LocaleLegalRoute: typeof LocaleLegalRoute
   LocaleNosotrosRoute: typeof LocaleNosotrosRoute
   LocaleViajesEscolaresRoute: typeof LocaleViajesEscolaresRoute
   LocaleIndexRoute: typeof LocaleIndexRoute
@@ -321,6 +341,7 @@ const LocaleRouteChildren: LocaleRouteChildren = {
   LocaleContactoRoute: LocaleContactoRoute,
   LocaleDestinosRoute: LocaleDestinosRouteWithChildren,
   LocaleExperienciasRoute: LocaleExperienciasRouteWithChildren,
+  LocaleLegalRoute: LocaleLegalRoute,
   LocaleNosotrosRoute: LocaleNosotrosRoute,
   LocaleViajesEscolaresRoute: LocaleViajesEscolaresRoute,
   LocaleIndexRoute: LocaleIndexRoute,
