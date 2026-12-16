@@ -130,6 +130,18 @@ import sandboardingLaJoyaG1Url from "@/assets/tours/sandboarding-la-joya-g1.webp
 import sandboardingLaJoyaG2Url from "@/assets/tours/sandboarding-la-joya-g2.webp?url";
 import sandboardingLaJoyaG3Url from "@/assets/tours/sandboarding-la-joya-g3.webp?url";
 import sandboardingLaJoyaG4Url from "@/assets/tours/sandboarding-la-joya-g4.webp?url";
+import lagunaDeSalinasCoverUrl from "@/assets/tours/laguna-de-salinas-cover.webp?url";
+import lagunaDeSalinasG1Url from "@/assets/tours/laguna-de-salinas-g1.webp?url";
+import lagunaDeSalinasG2Url from "@/assets/tours/laguna-de-salinas-g2.webp?url";
+import lagunaDeSalinasG3Url from "@/assets/tours/laguna-de-salinas-g3.webp?url";
+import lagunaDeSalinasG4Url from "@/assets/tours/laguna-de-salinas-g4.webp?url";
+import lagunaDeSalinasG5Url from "@/assets/tours/laguna-de-salinas-g5.webp?url";
+import lagunaDeSalinasG6Url from "@/assets/tours/laguna-de-salinas-g6.webp?url";
+import valleDeMajesCoverUrl from "@/assets/tours/valle-de-majes-cover.webp?url";
+import valleDeMajesG1Url from "@/assets/tours/valle-de-majes-g1.webp?url";
+import valleDeMajesG2Url from "@/assets/tours/valle-de-majes-g2.webp?url";
+import valleDeMajesG3Url from "@/assets/tours/valle-de-majes-g3.webp?url";
+import valleDeMajesG4Url from "@/assets/tours/valle-de-majes-g4.webp?url";
 import homeHeroVideoUrl from "@/assets/tours/home-hero.mp4?url";
 
 export type Photo = { url: string; width: number; height: number };
@@ -271,6 +283,18 @@ const sandboardingLaJoyaG1 = asAsset(sandboardingLaJoyaG1Url);
 const sandboardingLaJoyaG2 = asAsset(sandboardingLaJoyaG2Url);
 const sandboardingLaJoyaG3 = asAsset(sandboardingLaJoyaG3Url);
 const sandboardingLaJoyaG4 = asAsset(sandboardingLaJoyaG4Url);
+const lagunaDeSalinasCover = asAsset(lagunaDeSalinasCoverUrl);
+const lagunaDeSalinasG1 = asAsset(lagunaDeSalinasG1Url);
+const lagunaDeSalinasG2 = asAsset(lagunaDeSalinasG2Url);
+const lagunaDeSalinasG3 = asAsset(lagunaDeSalinasG3Url);
+const lagunaDeSalinasG4 = asAsset(lagunaDeSalinasG4Url);
+const lagunaDeSalinasG5 = asAsset(lagunaDeSalinasG5Url);
+const lagunaDeSalinasG6 = asAsset(lagunaDeSalinasG6Url);
+const valleDeMajesCover = asAsset(valleDeMajesCoverUrl);
+const valleDeMajesG1 = asAsset(valleDeMajesG1Url);
+const valleDeMajesG2 = asAsset(valleDeMajesG2Url);
+const valleDeMajesG3 = asAsset(valleDeMajesG3Url);
+const valleDeMajesG4 = asAsset(valleDeMajesG4Url);
 const homeHeroVideo = asAsset(homeHeroVideoUrl);
 
 const photo = (asset: Asset, width: number, height: number): Photo => ({
@@ -499,6 +523,26 @@ export const tourMedia: Record<string, TourMedia> = {
       photo(sandboardingLaJoyaG2, 960, 461),
       photo(sandboardingLaJoyaG3, 960, 623),
       photo(sandboardingLaJoyaG4, 1280, 831),
+    ],
+  },
+  "laguna-de-salinas": {
+    cover: photo(lagunaDeSalinasCover, 1500, 863),
+    gallery: [
+      photo(lagunaDeSalinasG1, 1000, 666),
+      photo(lagunaDeSalinasG2, 1600, 1200),
+      photo(lagunaDeSalinasG3, 620, 413),
+      photo(lagunaDeSalinasG4, 1600, 1200),
+      photo(lagunaDeSalinasG5, 1600, 1067),
+      photo(lagunaDeSalinasG6, 1500, 1000),
+    ],
+  },
+  "valle-de-majes": {
+    cover: photo(valleDeMajesCover, 800, 800),
+    gallery: [
+      photo(valleDeMajesG1, 800, 800),
+      photo(valleDeMajesG2, 800, 800),
+      photo(valleDeMajesG3, 800, 800),
+      photo(valleDeMajesG4, 800, 800),
     ],
   },
 };
