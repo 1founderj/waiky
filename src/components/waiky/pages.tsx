@@ -41,6 +41,15 @@ import { PageLink } from "./navigation";
 import { BookingForm } from "./booking";
 import { trackEvent } from "@/data/analytics";
 import { tourMedia } from "@/data/media";
+import arequipaPhotoUrl from "@/assets/home/arequipa.webp?url";
+import montanaPhotoUrl from "@/assets/home/categoria-montana.webp?url";
+import aventuraPhotoUrl from "@/assets/home/categoria-aventura.webp?url";
+import culturaPhotoUrl from "@/assets/home/categoria-cultura.webp?url";
+const categoryPhoto: Record<Category, string> = {
+  montana: montanaPhotoUrl,
+  aventura: aventuraPhotoUrl,
+  cultura: culturaPhotoUrl,
+};
 export function HomePage({ locale }: { locale: Locale }) {
   const d = dictionary(locale);
   return (
@@ -115,18 +124,30 @@ export function HomePage({ locale }: { locale: Locale }) {
               </PageLink>
             </Button>
           </div>
-          <PhotoPlaceholder locale={locale} className="destination-photo" index="AREQUIPA / PERÚ" />
+          <img
+            src={arequipaPhotoUrl}
+            alt={d.pages.destinations.title}
+            className="destination-photo"
+            width={1344}
+            height={756}
+            loading="lazy"
+            decoding="async"
+          />
         </div>
       </section>
       <section className="section-space container-wide">
         <SectionHeading eyebrow={d.ui.experiences} title={d.content.categoryTitle} />
         <div className="experience-grid">
-          {categories.map((c, i) => (
+          {categories.map((c) => (
             <PageLink locale={locale} page="category" slug={c} key={c} className="experience-item">
-              <PhotoPlaceholder
-                locale={locale}
+              <img
+                src={categoryPhoto[c]}
+                alt={d.categories[c].name}
                 className={`experience-photo experience-photo-${c}`}
-                index={`0${i + 1}`}
+                width={1344}
+                height={756}
+                loading="lazy"
+                decoding="async"
               />
               <div className="experience-label">
                 <CategoryIcon category={c} />

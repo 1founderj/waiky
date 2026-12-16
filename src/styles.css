@@ -756,6 +756,14 @@ h2 {
 .experience-photo-cultura {
   background: var(--band);
 }
+img.destination-photo,
+img.experience-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  background: var(--photo);
+}
 .experience-label {
   display: flex;
   align-items: center;
