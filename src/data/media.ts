@@ -72,6 +72,25 @@ import rutaDelSillarG3Url from "@/assets/tours/ruta-del-sillar-g3.webp?url";
 import rutaDelSillarG4Url from "@/assets/tours/ruta-del-sillar-g4.webp?url";
 import rutaDelSillarG5Url from "@/assets/tours/ruta-del-sillar-g5.webp?url";
 import colca1DiaCoverUrl from "@/assets/tours/colca-1-dia-cover.webp?url";
+import bikeTrailCoverUrl from "@/assets/tours/bike-trail-cover.webp?url";
+import bikeTrailG1Url from "@/assets/tours/bike-trail-g1.webp?url";
+import bikeTrailG2Url from "@/assets/tours/bike-trail-g2.webp?url";
+import raftingRioChiliCoverUrl from "@/assets/tours/rafting-rio-chili-cover.webp?url";
+import raftingRioChiliG1Url from "@/assets/tours/rafting-rio-chili-g1.webp?url";
+import raftingRioChiliG2Url from "@/assets/tours/rafting-rio-chili-g2.webp?url";
+import escaladaEnRocaCoverUrl from "@/assets/tours/escalada-en-roca-cover.webp?url";
+import escaladaEnRocaG1Url from "@/assets/tours/escalada-en-roca-g1.webp?url";
+import escaladaEnRocaG2Url from "@/assets/tours/escalada-en-roca-g2.webp?url";
+import cuatrimotosParqueDeLasRocasCoverUrl from "@/assets/tours/cuatrimotos-parque-de-las-rocas-cover.webp?url";
+import cuatrimotosParqueDeLasRocasG1Url from "@/assets/tours/cuatrimotos-parque-de-las-rocas-g1.webp?url";
+import cuatrimotosParqueDeLasRocasG2Url from "@/assets/tours/cuatrimotos-parque-de-las-rocas-g2.webp?url";
+import cuatrimotosParqueDeLasRocasG3Url from "@/assets/tours/cuatrimotos-parque-de-las-rocas-g3.webp?url";
+import cuatrimotosParqueDeLasRocasG4Url from "@/assets/tours/cuatrimotos-parque-de-las-rocas-g4.webp?url";
+import cuatrimotosParqueDeLasRocasG5Url from "@/assets/tours/cuatrimotos-parque-de-las-rocas-g5.webp?url";
+import volcanUbinasCoverUrl from "@/assets/tours/volcan-ubinas-cover.webp?url";
+import volcanUbinasG1Url from "@/assets/tours/volcan-ubinas-g1.webp?url";
+import volcanUbinasG2Url from "@/assets/tours/volcan-ubinas-g2.webp?url";
+import volcanUbinasG3Url from "@/assets/tours/volcan-ubinas-g3.webp?url";
 import homeHeroVideoUrl from "@/assets/tours/home-hero.mp4?url";
 
 export type Photo = { url: string; width: number; height: number };
@@ -155,6 +174,25 @@ const rutaDelSillarG3 = asAsset(rutaDelSillarG3Url);
 const rutaDelSillarG4 = asAsset(rutaDelSillarG4Url);
 const rutaDelSillarG5 = asAsset(rutaDelSillarG5Url);
 const colca1DiaCover = asAsset(colca1DiaCoverUrl);
+const bikeTrailCover = asAsset(bikeTrailCoverUrl);
+const bikeTrailG1 = asAsset(bikeTrailG1Url);
+const bikeTrailG2 = asAsset(bikeTrailG2Url);
+const raftingRioChiliCover = asAsset(raftingRioChiliCoverUrl);
+const raftingRioChiliG1 = asAsset(raftingRioChiliG1Url);
+const raftingRioChiliG2 = asAsset(raftingRioChiliG2Url);
+const escaladaEnRocaCover = asAsset(escaladaEnRocaCoverUrl);
+const escaladaEnRocaG1 = asAsset(escaladaEnRocaG1Url);
+const escaladaEnRocaG2 = asAsset(escaladaEnRocaG2Url);
+const cuatrimotosParqueDeLasRocasCover = asAsset(cuatrimotosParqueDeLasRocasCoverUrl);
+const cuatrimotosParqueDeLasRocasG1 = asAsset(cuatrimotosParqueDeLasRocasG1Url);
+const cuatrimotosParqueDeLasRocasG2 = asAsset(cuatrimotosParqueDeLasRocasG2Url);
+const cuatrimotosParqueDeLasRocasG3 = asAsset(cuatrimotosParqueDeLasRocasG3Url);
+const cuatrimotosParqueDeLasRocasG4 = asAsset(cuatrimotosParqueDeLasRocasG4Url);
+const cuatrimotosParqueDeLasRocasG5 = asAsset(cuatrimotosParqueDeLasRocasG5Url);
+const volcanUbinasCover = asAsset(volcanUbinasCoverUrl);
+const volcanUbinasG1 = asAsset(volcanUbinasG1Url);
+const volcanUbinasG2 = asAsset(volcanUbinasG2Url);
+const volcanUbinasG3 = asAsset(volcanUbinasG3Url);
 const homeHeroVideo = asAsset(homeHeroVideoUrl);
 
 const photo = (asset: Asset, width: number, height: number): Photo => ({
@@ -277,6 +315,36 @@ export const tourMedia: Record<string, TourMedia> = {
   },
   "colca-1-dia": {
     cover: photo(colca1DiaCover, 1280, 1144),
+  },
+  "bike-trail": {
+    cover: photo(bikeTrailCover, 1344, 756),
+    gallery: [photo(bikeTrailG1, 1344, 756), photo(bikeTrailG2, 1344, 756)],
+  },
+  "rafting-rio-chili": {
+    cover: photo(raftingRioChiliCover, 1344, 756),
+    gallery: [photo(raftingRioChiliG1, 1344, 756), photo(raftingRioChiliG2, 1344, 756)],
+  },
+  "escalada-en-roca": {
+    cover: photo(escaladaEnRocaCover, 1344, 756),
+    gallery: [photo(escaladaEnRocaG1, 1344, 756), photo(escaladaEnRocaG2, 1344, 756)],
+  },
+  "cuatrimotos-parque-de-las-rocas": {
+    cover: photo(cuatrimotosParqueDeLasRocasCover, 1344, 756),
+    gallery: [
+      photo(cuatrimotosParqueDeLasRocasG1, 1344, 756),
+      photo(cuatrimotosParqueDeLasRocasG2, 1263, 947),
+      photo(cuatrimotosParqueDeLasRocasG3, 1344, 756),
+      photo(cuatrimotosParqueDeLasRocasG4, 1263, 947),
+      photo(cuatrimotosParqueDeLasRocasG5, 1263, 947),
+    ],
+  },
+  "volcan-ubinas": {
+    cover: photo(volcanUbinasCover, 1344, 756),
+    gallery: [
+      photo(volcanUbinasG1, 1344, 756),
+      photo(volcanUbinasG2, 1344, 756),
+      photo(volcanUbinasG3, 1344, 756),
+    ],
   },
 };
 export const homeHero = clip(homeHeroVideo, coropunaCover, 1920, 1080);
