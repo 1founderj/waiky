@@ -75,12 +75,16 @@ import colca1DiaCoverUrl from "@/assets/tours/colca-1-dia-cover.webp?url";
 import bikeTrailCoverUrl from "@/assets/tours/bike-trail-cover.webp?url";
 import bikeTrailG1Url from "@/assets/tours/bike-trail-g1.webp?url";
 import bikeTrailG2Url from "@/assets/tours/bike-trail-g2.webp?url";
+import bikeTrailG3Url from "@/assets/tours/bike-trail-g3.webp?url";
+import bikeTrailG4Url from "@/assets/tours/bike-trail-g4.webp?url";
+import bikeTrailG5Url from "@/assets/tours/bike-trail-g5.webp?url";
 import raftingRioChiliCoverUrl from "@/assets/tours/rafting-rio-chili-cover.webp?url";
 import raftingRioChiliG1Url from "@/assets/tours/rafting-rio-chili-g1.webp?url";
 import raftingRioChiliG2Url from "@/assets/tours/rafting-rio-chili-g2.webp?url";
 import escaladaEnRocaCoverUrl from "@/assets/tours/escalada-en-roca-cover.webp?url";
 import escaladaEnRocaG1Url from "@/assets/tours/escalada-en-roca-g1.webp?url";
 import escaladaEnRocaG2Url from "@/assets/tours/escalada-en-roca-g2.webp?url";
+import escaladaEnRocaG3Url from "@/assets/tours/escalada-en-roca-g3.webp?url";
 import cuatrimotosParqueDeLasRocasCoverUrl from "@/assets/tours/cuatrimotos-parque-de-las-rocas-cover.webp?url";
 import cuatrimotosParqueDeLasRocasG1Url from "@/assets/tours/cuatrimotos-parque-de-las-rocas-g1.webp?url";
 import cuatrimotosParqueDeLasRocasG2Url from "@/assets/tours/cuatrimotos-parque-de-las-rocas-g2.webp?url";
@@ -91,6 +95,11 @@ import volcanUbinasCoverUrl from "@/assets/tours/volcan-ubinas-cover.webp?url";
 import volcanUbinasG1Url from "@/assets/tours/volcan-ubinas-g1.webp?url";
 import volcanUbinasG2Url from "@/assets/tours/volcan-ubinas-g2.webp?url";
 import volcanUbinasG3Url from "@/assets/tours/volcan-ubinas-g3.webp?url";
+import sandboardingLaJoyaCoverUrl from "@/assets/tours/sandboarding-la-joya-cover.webp?url";
+import sandboardingLaJoyaG1Url from "@/assets/tours/sandboarding-la-joya-g1.webp?url";
+import sandboardingLaJoyaG2Url from "@/assets/tours/sandboarding-la-joya-g2.webp?url";
+import sandboardingLaJoyaG3Url from "@/assets/tours/sandboarding-la-joya-g3.webp?url";
+import sandboardingLaJoyaG4Url from "@/assets/tours/sandboarding-la-joya-g4.webp?url";
 import homeHeroVideoUrl from "@/assets/tours/home-hero.mp4?url";
 
 export type Photo = { url: string; width: number; height: number };
@@ -177,12 +186,16 @@ const colca1DiaCover = asAsset(colca1DiaCoverUrl);
 const bikeTrailCover = asAsset(bikeTrailCoverUrl);
 const bikeTrailG1 = asAsset(bikeTrailG1Url);
 const bikeTrailG2 = asAsset(bikeTrailG2Url);
+const bikeTrailG3 = asAsset(bikeTrailG3Url);
+const bikeTrailG4 = asAsset(bikeTrailG4Url);
+const bikeTrailG5 = asAsset(bikeTrailG5Url);
 const raftingRioChiliCover = asAsset(raftingRioChiliCoverUrl);
 const raftingRioChiliG1 = asAsset(raftingRioChiliG1Url);
 const raftingRioChiliG2 = asAsset(raftingRioChiliG2Url);
 const escaladaEnRocaCover = asAsset(escaladaEnRocaCoverUrl);
 const escaladaEnRocaG1 = asAsset(escaladaEnRocaG1Url);
 const escaladaEnRocaG2 = asAsset(escaladaEnRocaG2Url);
+const escaladaEnRocaG3 = asAsset(escaladaEnRocaG3Url);
 const cuatrimotosParqueDeLasRocasCover = asAsset(cuatrimotosParqueDeLasRocasCoverUrl);
 const cuatrimotosParqueDeLasRocasG1 = asAsset(cuatrimotosParqueDeLasRocasG1Url);
 const cuatrimotosParqueDeLasRocasG2 = asAsset(cuatrimotosParqueDeLasRocasG2Url);
@@ -193,6 +206,11 @@ const volcanUbinasCover = asAsset(volcanUbinasCoverUrl);
 const volcanUbinasG1 = asAsset(volcanUbinasG1Url);
 const volcanUbinasG2 = asAsset(volcanUbinasG2Url);
 const volcanUbinasG3 = asAsset(volcanUbinasG3Url);
+const sandboardingLaJoyaCover = asAsset(sandboardingLaJoyaCoverUrl);
+const sandboardingLaJoyaG1 = asAsset(sandboardingLaJoyaG1Url);
+const sandboardingLaJoyaG2 = asAsset(sandboardingLaJoyaG2Url);
+const sandboardingLaJoyaG3 = asAsset(sandboardingLaJoyaG3Url);
+const sandboardingLaJoyaG4 = asAsset(sandboardingLaJoyaG4Url);
 const homeHeroVideo = asAsset(homeHeroVideoUrl);
 
 const photo = (asset: Asset, width: number, height: number): Photo => ({
@@ -318,7 +336,13 @@ export const tourMedia: Record<string, TourMedia> = {
   },
   "bike-trail": {
     cover: photo(bikeTrailCover, 1344, 756),
-    gallery: [photo(bikeTrailG1, 1344, 756), photo(bikeTrailG2, 1344, 756)],
+    gallery: [
+      photo(bikeTrailG1, 1344, 756),
+      photo(bikeTrailG2, 1344, 756),
+      photo(bikeTrailG3, 1200, 1134),
+      photo(bikeTrailG4, 1280, 831),
+      photo(bikeTrailG5, 1280, 831),
+    ],
   },
   "rafting-rio-chili": {
     cover: photo(raftingRioChiliCover, 1344, 756),
@@ -326,7 +350,11 @@ export const tourMedia: Record<string, TourMedia> = {
   },
   "escalada-en-roca": {
     cover: photo(escaladaEnRocaCover, 1344, 756),
-    gallery: [photo(escaladaEnRocaG1, 1344, 756), photo(escaladaEnRocaG2, 1344, 756)],
+    gallery: [
+      photo(escaladaEnRocaG1, 1344, 756),
+      photo(escaladaEnRocaG2, 1344, 756),
+      photo(escaladaEnRocaG3, 1344, 756),
+    ],
   },
   "cuatrimotos-parque-de-las-rocas": {
     cover: photo(cuatrimotosParqueDeLasRocasCover, 1344, 756),
@@ -344,6 +372,15 @@ export const tourMedia: Record<string, TourMedia> = {
       photo(volcanUbinasG1, 1344, 756),
       photo(volcanUbinasG2, 1344, 756),
       photo(volcanUbinasG3, 1344, 756),
+    ],
+  },
+  "sandboarding-la-joya": {
+    cover: photo(sandboardingLaJoyaCover, 1280, 831),
+    gallery: [
+      photo(sandboardingLaJoyaG1, 1280, 1280),
+      photo(sandboardingLaJoyaG2, 960, 461),
+      photo(sandboardingLaJoyaG3, 960, 623),
+      photo(sandboardingLaJoyaG4, 1280, 831),
     ],
   },
 };
