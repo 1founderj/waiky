@@ -71,7 +71,37 @@ import rutaDelSillarG2Url from "@/assets/tours/ruta-del-sillar-g2.webp?url";
 import rutaDelSillarG3Url from "@/assets/tours/ruta-del-sillar-g3.webp?url";
 import rutaDelSillarG4Url from "@/assets/tours/ruta-del-sillar-g4.webp?url";
 import rutaDelSillarG5Url from "@/assets/tours/ruta-del-sillar-g5.webp?url";
-import colca1DiaCoverUrl from "@/assets/tours/colca-1-dia-cover.webp?url";
+import colca19Url from "@/assets/tours/colca-19.webp?url";
+import colcaCruzUrl from "@/assets/tours/colca-cruz.webp?url";
+import colca09Url from "@/assets/tours/colca-09.webp?url";
+import colca13Url from "@/assets/tours/colca-13.webp?url";
+import colca01Url from "@/assets/tours/colca-01.webp?url";
+import colca20Url from "@/assets/tours/colca-20.webp?url";
+import colca07Url from "@/assets/tours/colca-07.webp?url";
+import colca12Url from "@/assets/tours/colca-12.webp?url";
+import colca10Url from "@/assets/tours/colca-10.webp?url";
+import colca11Url from "@/assets/tours/colca-11.webp?url";
+import colca02Url from "@/assets/tours/colca-02.webp?url";
+import colca06Url from "@/assets/tours/colca-06.webp?url";
+import colca16Url from "@/assets/tours/colca-16.webp?url";
+import colca04Url from "@/assets/tours/colca-04.webp?url";
+import colca14Url from "@/assets/tours/colca-14.webp?url";
+import colca17Url from "@/assets/tours/colca-17.webp?url";
+import colca15Url from "@/assets/tours/colca-15.webp?url";
+import colca05Url from "@/assets/tours/colca-05.webp?url";
+import colca03Url from "@/assets/tours/colca-03.webp?url";
+import colca18Url from "@/assets/tours/colca-18.webp?url";
+import colca08Url from "@/assets/tours/colca-08.webp?url";
+import mistiChiguataCoverUrl from "@/assets/tours/misti-chiguata-cover.webp?url";
+import mistiChiguataG1Url from "@/assets/tours/misti-chiguata-g1.webp?url";
+import mistiChiguataG2Url from "@/assets/tours/misti-chiguata-g2.webp?url";
+import mistiChiguataG3Url from "@/assets/tours/misti-chiguata-g3.webp?url";
+import mistiChiguataG4Url from "@/assets/tours/misti-chiguata-g4.webp?url";
+import mistiChiguataG5Url from "@/assets/tours/misti-chiguata-g5.webp?url";
+import catarataDePillonesCoverUrl from "@/assets/tours/catarata-de-pillones-cover.webp?url";
+import catarataDePillonesG1Url from "@/assets/tours/catarata-de-pillones-g1.webp?url";
+import catarataDePillonesG2Url from "@/assets/tours/catarata-de-pillones-g2.webp?url";
+import catarataDePillonesG3Url from "@/assets/tours/catarata-de-pillones-g3.webp?url";
 import bikeTrailCoverUrl from "@/assets/tours/bike-trail-cover.webp?url";
 import bikeTrailG1Url from "@/assets/tours/bike-trail-g1.webp?url";
 import bikeTrailG2Url from "@/assets/tours/bike-trail-g2.webp?url";
@@ -182,7 +212,37 @@ const rutaDelSillarG2 = asAsset(rutaDelSillarG2Url);
 const rutaDelSillarG3 = asAsset(rutaDelSillarG3Url);
 const rutaDelSillarG4 = asAsset(rutaDelSillarG4Url);
 const rutaDelSillarG5 = asAsset(rutaDelSillarG5Url);
-const colca1DiaCover = asAsset(colca1DiaCoverUrl);
+const colca19 = asAsset(colca19Url);
+const colcaCruz = asAsset(colcaCruzUrl);
+const colca09 = asAsset(colca09Url);
+const colca13 = asAsset(colca13Url);
+const colca01 = asAsset(colca01Url);
+const colca20 = asAsset(colca20Url);
+const colca07 = asAsset(colca07Url);
+const colca12 = asAsset(colca12Url);
+const colca10 = asAsset(colca10Url);
+const colca11 = asAsset(colca11Url);
+const colca02 = asAsset(colca02Url);
+const colca06 = asAsset(colca06Url);
+const colca16 = asAsset(colca16Url);
+const colca04 = asAsset(colca04Url);
+const colca14 = asAsset(colca14Url);
+const colca17 = asAsset(colca17Url);
+const colca15 = asAsset(colca15Url);
+const colca05 = asAsset(colca05Url);
+const colca03 = asAsset(colca03Url);
+const colca18 = asAsset(colca18Url);
+const colca08 = asAsset(colca08Url);
+const mistiChiguataCover = asAsset(mistiChiguataCoverUrl);
+const mistiChiguataG1 = asAsset(mistiChiguataG1Url);
+const mistiChiguataG2 = asAsset(mistiChiguataG2Url);
+const mistiChiguataG3 = asAsset(mistiChiguataG3Url);
+const mistiChiguataG4 = asAsset(mistiChiguataG4Url);
+const mistiChiguataG5 = asAsset(mistiChiguataG5Url);
+const catarataDePillonesCover = asAsset(catarataDePillonesCoverUrl);
+const catarataDePillonesG1 = asAsset(catarataDePillonesG1Url);
+const catarataDePillonesG2 = asAsset(catarataDePillonesG2Url);
+const catarataDePillonesG3 = asAsset(catarataDePillonesG3Url);
 const bikeTrailCover = asAsset(bikeTrailCoverUrl);
 const bikeTrailG1 = asAsset(bikeTrailG1Url);
 const bikeTrailG2 = asAsset(bikeTrailG2Url);
@@ -332,7 +392,65 @@ export const tourMedia: Record<string, TourMedia> = {
     ],
   },
   "colca-1-dia": {
-    cover: photo(colca1DiaCover, 1280, 1144),
+    cover: photo(colca19, 1600, 1200),
+    gallery: [
+      photo(colcaCruz, 1280, 1144),
+      photo(colca09, 1400, 1050),
+      photo(colca13, 900, 1200),
+      photo(colca01, 1400, 1050),
+      photo(colca20, 1200, 1600),
+    ],
+  },
+  "colca-convencional-2-dias": {
+    cover: photo(colca07, 1600, 1200),
+    gallery: [
+      photo(colca09, 1400, 1050),
+      photo(colca12, 1200, 1600),
+      photo(colca20, 1200, 1600),
+      photo(colca10, 1600, 1200),
+      photo(colca11, 1200, 1600),
+      photo(colcaCruz, 1280, 1144),
+    ],
+  },
+  "colca-trekking-2-dias": {
+    cover: photo(colca02, 900, 1200),
+    gallery: [
+      photo(colca06, 750, 1000),
+      photo(colca16, 901, 1600),
+      photo(colca04, 900, 1200),
+      photo(colca14, 1200, 1600),
+      photo(colca17, 1050, 1400),
+      photo(colca15, 1600, 901),
+    ],
+  },
+  "colca-trekking-3-dias": {
+    cover: photo(colca05, 1200, 1600),
+    gallery: [
+      photo(colca03, 1200, 1600),
+      photo(colca15, 1600, 901),
+      photo(colca18, 1200, 1600),
+      photo(colca08, 1200, 1600),
+      photo(colca17, 1050, 1400),
+      photo(colca10, 1600, 1200),
+    ],
+  },
+  "misti-chiguata": {
+    cover: photo(mistiChiguataCover, 1600, 1200),
+    gallery: [
+      photo(mistiChiguataG1, 1200, 1600),
+      photo(mistiChiguataG2, 1600, 1200),
+      photo(mistiChiguataG3, 1600, 1200),
+      photo(mistiChiguataG4, 1600, 1200),
+      photo(mistiChiguataG5, 1600, 1200),
+    ],
+  },
+  "catarata-de-pillones": {
+    cover: photo(catarataDePillonesCover, 576, 384),
+    gallery: [
+      photo(catarataDePillonesG1, 547, 365),
+      photo(catarataDePillonesG2, 720, 480),
+      photo(catarataDePillonesG3, 768, 1024),
+    ],
   },
   "bike-trail": {
     cover: photo(bikeTrailCover, 1344, 756),
