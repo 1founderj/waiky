@@ -1,8 +1,20 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { useRouterState } from "@tanstack/react-router";
-import { ArrowUpRight, Menu, X, MapPin, Mail, MessageCircle, Globe, Instagram } from "lucide-react";
+import {
+  ArrowUpRight,
+  Menu,
+  X,
+  MapPin,
+  Mail,
+  MessageCircle,
+  Globe,
+  Instagram,
+  Sun,
+  Moon,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoUrl from "@/assets/tours/waiky-logo.png?url";
+import logoBlackUrl from "@/assets/logo/logo-negro.png?url";
+import logoWhiteUrl from "@/assets/logo/logo-blanco.png?url";
 import { contact, getLocale, locales } from "@/data/site";
 import { dictionary } from "@/data/i18n";
 import { whatsappLink } from "@/data/whatsapp";
@@ -48,6 +60,16 @@ export function SiteShell({ children }: { children: ReactNode }) {
     return () => document.removeEventListener("click", click);
   }, [locale, pathname]);
   const nav: Page[] = ["destinations", "experiences", "about", "schools", "contact"];
+  function toggleTheme() {
+    const root = document.documentElement;
+    const next = !root.classList.contains("dark");
+    root.classList.toggle("dark", next);
+    try {
+      localStorage.setItem("waiky-theme", next ? "dark" : "light");
+    } catch {
+      // Sin almacenamiento: el cambio vale solo para esta visita.
+    }
+  }
   const label = (p: Page) =>
     p === "destinations"
       ? t.destinations
@@ -63,7 +85,20 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <header className="site-header">
         <div className="header-inner">
           <PageLink locale={locale} page="home" className="brand-logo">
-            <img src={logoUrl} alt="Waiky Adventours" width="190" height="74" />
+            <img
+              className="logo-on-light"
+              src={logoBlackUrl}
+              alt="Waiky Adventours"
+              width="190"
+              height="74"
+            />
+            <img
+              className="logo-on-dark"
+              src={logoWhiteUrl}
+              alt="Waiky Adventours"
+              width="190"
+              height="74"
+            />
           </PageLink>
           <nav className="desktop-nav" aria-label={t.menu}>
             {nav.map((p) => (
@@ -78,6 +113,17 @@ export function SiteShell({ children }: { children: ReactNode }) {
             ))}
           </nav>
           <div className="header-tools">
+            <Button
+              variant="ghost"
+              size="icon"
+              className="theme-toggle"
+              aria-label={t.theme}
+              title={t.theme}
+              onClick={toggleTheme}
+            >
+              <Moon className="theme-icon theme-icon-light" />
+              <Sun className="theme-icon theme-icon-dark" />
+            </Button>
             <div className="language-control">
               <Button
                 variant="ghost"
@@ -162,7 +208,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <PageLink locale={locale} page="home">
               <img
                 className="footer-logo"
-                src={logoUrl}
+                src={logoWhiteUrl}
                 alt="Waiky Adventours"
                 width="216"
                 height="85"

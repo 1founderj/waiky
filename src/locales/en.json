@@ -80,7 +80,8 @@
     "threeDays": "3 days / 2 nights",
     "day3": "Day 3",
     "before": "was",
-    "legal": "Legal"
+    "legal": "Legal",
+    "theme": "Switch between light and dark theme"
   },
   "pages": {
     "home": {
