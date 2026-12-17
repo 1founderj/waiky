@@ -46,6 +46,7 @@ import montanaPhotoUrl from "@/assets/home/categoria-montana.webp?url";
 import aventuraPhotoUrl from "@/assets/home/categoria-aventura.webp?url";
 import culturaPhotoUrl from "@/assets/home/categoria-cultura.webp?url";
 import equipoPhotoUrl from "@/assets/home/equipo-waiky.webp?url";
+import heroWordmarkUrl from "@/assets/logo/hero-wordmark.png?url";
 const categoryPhoto: Record<Category, string> = {
   montana: montanaPhotoUrl,
   aventura: aventuraPhotoUrl,
@@ -63,8 +64,17 @@ export function HomePage({ locale }: { locale: Locale }) {
             <span className="status-dot" />
             {d.content.heroEyebrow}
           </p>
-          <h1>
-            WAIKY<span>ADVENTOURS</span>
+          <h1 className="hero-title">
+            <span className="sr-only">Waiky Adventours</span>
+            <img
+              className="hero-wordmark"
+              src={heroWordmarkUrl}
+              alt=""
+              aria-hidden="true"
+              width={947}
+              height={312}
+              fetchPriority="high"
+            />
           </h1>
           <p className="hero-description">{d.content.heroDesc}</p>
           <ExploreButton locale={locale} />

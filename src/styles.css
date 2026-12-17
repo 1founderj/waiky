@@ -500,9 +500,10 @@ img.tour-photo {
   font-weight: 600;
   margin-bottom: 27px;
 }
-.home-hero h1 > span {
+.hero-wordmark {
   display: block;
-  font-size: 100px;
+  width: clamp(280px, 45vw, 560px);
+  height: auto;
 }
 .hero-description {
   font-size: 15px;
@@ -1605,9 +1606,6 @@ img.about-photo {
   .home-hero h1 {
     font-size: 143px;
   }
-  .home-hero h1 > span {
-    font-size: 115px;
-  }
   .hero-description {
     margin-top: 30px;
   }
@@ -1692,9 +1690,6 @@ img.about-photo {
   }
   .home-hero h1 {
     font-size: 112px;
-  }
-  .home-hero h1 > span {
-    font-size: 88px;
   }
   .tour-grid {
     gap: 25px 20px;
@@ -1791,9 +1786,6 @@ img.about-photo {
   .home-hero h1 {
     font-size: 90px;
     line-height: 0.9;
-  }
-  .home-hero h1 > span {
-    font-size: 70px;
   }
   .hero-description {
     font-size: 13px;
@@ -2118,9 +2110,6 @@ img.about-photo {
   }
   .home-hero h1 {
     font-size: 82px;
-  }
-  .home-hero h1 > span {
-    font-size: 62px;
   }
   .hero-content {
     padding-top: 47px;
