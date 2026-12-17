@@ -1,0 +1,96 @@
+/*
+ * Identidad visual · Manual de marca Waiky Adventours v1.0 (2026)
+ * Este archivo concentra TODO el cambio de identidad: tipografía, colores y acentos.
+ * Para deshacerlo: eliminar el enlace a este archivo en src/routes/__root.tsx
+ * (o borrar este archivo), o volver a la rama main.
+ *
+ * Paleta del manual: Oro #9C7108 · Negro #231F20 · Blanco #FFFFFF · Marfil #F7F1E3.
+ * Tipografía: Alegreya Sans ExtraBold (títulos) y Regular (texto), respaldo Arial.
+ * Los logos blanco y negro se mantienen tal como están.
+ */
+@import url("https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap");
+
+:root {
+  --font-sans: "Alegreya Sans", Arial, sans-serif;
+  --font-display: "Alegreya Sans", Arial, sans-serif;
+  --brand-gold: #9c7108;
+  --brand-gold-ink: #9c7108;
+
+  --background: #f7f1e3;
+  --foreground: #231f20;
+  --card: #ffffff;
+  --primary: #9c7108;
+  --primary-foreground: #ffffff;
+  --secondary: #efe6d4;
+  --muted: #efe6d4;
+  --muted-foreground: #5f5547;
+  --accent: #e7d9bb;
+  --destructive: #8c3a2b;
+  --border: #e2d5ba;
+  --ring: #9c7108;
+  --hero: #231f20;
+  --hero-foreground: #f7f1e3;
+  --hero-muted: #cdc1ad;
+  --hero-border: rgb(247 241 227 / 0.2);
+  --photo: #ede3cf;
+  --photo-line: #d2c4a6;
+  --photo-symbol: #b5a37f;
+  --band: #ffffff;
+  --footer: #231f20;
+  --overlay: rgb(35 31 32 / 0.8);
+  --shadow-menu: 0 8px 25px rgb(35 31 32 / 0.14);
+}
+
+.dark {
+  --background: #231f20;
+  --foreground: #f7f1e3;
+  --card: #2b2627;
+  --primary: #9c7108;
+  --primary-foreground: #ffffff;
+  --secondary: #2f2a2b;
+  --muted: #2f2a2b;
+  --muted-foreground: #c8bca8;
+  --accent: #3a3224;
+  --destructive: #c98a7a;
+  --border: #3f3738;
+  --ring: #d2a94f;
+  --brand-gold-ink: #d2a94f;
+  --hero: #141112;
+  --hero-foreground: #f7f1e3;
+  --hero-muted: #c8bca8;
+  --hero-border: rgb(247 241 227 / 0.2);
+  --photo: #2f2a2b;
+  --photo-line: #463d3a;
+  --photo-symbol: #6d5e44;
+  --band: #1b1819;
+  --footer: #141112;
+  --overlay: rgb(15 13 14 / 0.85);
+  --shadow-menu: 0 8px 25px rgb(0 0 0 / 0.55);
+}
+
+/* Títulos y nombres de tours en Alegreya Sans ExtraBold (800) */
+:root h1,
+:root h2,
+:root h3 {
+  font-weight: 800;
+}
+
+/* El oro se reserva para títulos grandes y acentos; el texto pequeño va en negro */
+.page-intro h1,
+.tour-title-row h1,
+.section-heading h2,
+.destination-copy h2,
+.about-preview h2,
+.editorial-copy h2,
+.school-point h2,
+.tour-detail-main h2,
+.legal-section h2,
+.legal-contact h2,
+.tour-card h3,
+.experience-label h3 {
+  color: var(--brand-gold-ink);
+}
+
+.text-link {
+  color: var(--brand-gold-ink);
+}
