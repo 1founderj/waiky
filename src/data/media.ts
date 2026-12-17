@@ -142,6 +142,17 @@ import valleDeMajesG1Url from "@/assets/tours/valle-de-majes-g1.webp?url";
 import valleDeMajesG2Url from "@/assets/tours/valle-de-majes-g2.webp?url";
 import valleDeMajesG3Url from "@/assets/tours/valle-de-majes-g3.webp?url";
 import valleDeMajesG4Url from "@/assets/tours/valle-de-majes-g4.webp?url";
+import campinaArequipaCoverUrl from "@/assets/tours/campina-arequipa-cover.webp?url";
+import campinaArequipaG1Url from "@/assets/tours/campina-arequipa-g1.webp?url";
+import campinaArequipaG2Url from "@/assets/tours/campina-arequipa-g2.webp?url";
+import campinaArequipaG3Url from "@/assets/tours/campina-arequipa-g3.webp?url";
+import campinaArequipaG4Url from "@/assets/tours/campina-arequipa-g4.webp?url";
+import campinaArequipaG5Url from "@/assets/tours/campina-arequipa-g5.webp?url";
+import campinaArequipaG6Url from "@/assets/tours/campina-arequipa-g6.webp?url";
+import campinaArequipaG7Url from "@/assets/tours/campina-arequipa-g7.webp?url";
+import campinaArequipaG8Url from "@/assets/tours/campina-arequipa-g8.webp?url";
+import campinaArequipaG9Url from "@/assets/tours/campina-arequipa-g9.webp?url";
+import campinaArequipaG10Url from "@/assets/tours/campina-arequipa-g10.webp?url";
 import homeHeroVideoUrl from "@/assets/tours/home-hero.mp4?url";
 
 export type Photo = { url: string; width: number; height: number };
@@ -295,6 +306,17 @@ const valleDeMajesG1 = asAsset(valleDeMajesG1Url);
 const valleDeMajesG2 = asAsset(valleDeMajesG2Url);
 const valleDeMajesG3 = asAsset(valleDeMajesG3Url);
 const valleDeMajesG4 = asAsset(valleDeMajesG4Url);
+const campinaArequipaCover = asAsset(campinaArequipaCoverUrl);
+const campinaArequipaG1 = asAsset(campinaArequipaG1Url);
+const campinaArequipaG2 = asAsset(campinaArequipaG2Url);
+const campinaArequipaG3 = asAsset(campinaArequipaG3Url);
+const campinaArequipaG4 = asAsset(campinaArequipaG4Url);
+const campinaArequipaG5 = asAsset(campinaArequipaG5Url);
+const campinaArequipaG6 = asAsset(campinaArequipaG6Url);
+const campinaArequipaG7 = asAsset(campinaArequipaG7Url);
+const campinaArequipaG8 = asAsset(campinaArequipaG8Url);
+const campinaArequipaG9 = asAsset(campinaArequipaG9Url);
+const campinaArequipaG10 = asAsset(campinaArequipaG10Url);
 const homeHeroVideo = asAsset(homeHeroVideoUrl);
 
 const photo = (asset: Asset, width: number, height: number): Photo => ({
@@ -543,6 +565,21 @@ export const tourMedia: Record<string, TourMedia> = {
       photo(valleDeMajesG2, 800, 800),
       photo(valleDeMajesG3, 800, 800),
       photo(valleDeMajesG4, 800, 800),
+    ],
+  },
+  "campina-arequipa": {
+    cover: photo(campinaArequipaCover, 1600, 1200),
+    gallery: [
+      photo(campinaArequipaG1, 1400, 1050),
+      photo(campinaArequipaG2, 900, 1600),
+      photo(campinaArequipaG3, 900, 1600),
+      photo(campinaArequipaG4, 1600, 1200),
+      photo(campinaArequipaG5, 1600, 1200),
+      photo(campinaArequipaG6, 1200, 1600),
+      photo(campinaArequipaG7, 1200, 1600),
+      photo(campinaArequipaG8, 1600, 1200),
+      photo(campinaArequipaG9, 1600, 1200),
+      photo(campinaArequipaG10, 1600, 1200),
     ],
   },
 };
