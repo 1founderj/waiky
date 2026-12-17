@@ -505,6 +505,18 @@ img.tour-photo {
   width: clamp(280px, 45vw, 560px);
   height: auto;
 }
+.hero-sun {
+  position: absolute;
+  left: 55%;
+  top: 50%;
+  width: clamp(220px, 22vw, 400px);
+  height: auto;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  opacity: 0.16;
+  pointer-events: none;
+  user-select: none;
+}
 .hero-description {
   font-size: 15px;
   line-height: 1.8;
@@ -1776,6 +1788,11 @@ img.about-photo {
   }
   .home-hero {
     height: 540px;
+  }
+  .hero-sun {
+    width: 190px;
+    opacity: 0.12;
+    left: 62%;
   }
   .hero-content {
     padding-top: 52px;
