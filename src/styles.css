@@ -1441,6 +1441,12 @@ img.experience-photo {
 .about-photo {
   height: 460px;
 }
+img.about-photo {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  background: var(--photo);
+}
 .editorial-copy h2 {
   white-space: pre-line;
   font-size: 43px;

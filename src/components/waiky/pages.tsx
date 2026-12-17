@@ -45,6 +45,7 @@ import arequipaPhotoUrl from "@/assets/home/arequipa.webp?url";
 import montanaPhotoUrl from "@/assets/home/categoria-montana.webp?url";
 import aventuraPhotoUrl from "@/assets/home/categoria-aventura.webp?url";
 import culturaPhotoUrl from "@/assets/home/categoria-cultura.webp?url";
+import equipoPhotoUrl from "@/assets/home/equipo-waiky.webp?url";
 const categoryPhoto: Record<Category, string> = {
   montana: montanaPhotoUrl,
   aventura: aventuraPhotoUrl,
@@ -617,7 +618,15 @@ export function AboutPage({ locale }: { locale: Locale }) {
         eyebrow={d.ui.about}
       />
       <section className="container-wide about-page-layout">
-        <PhotoPlaceholder locale={locale} className="about-photo" index="WAIKY / AREQUIPA" />
+        <img
+          src={equipoPhotoUrl}
+          alt={d.ui.aboutPhoto}
+          className="about-photo"
+          width={1088}
+          height={925}
+          loading="lazy"
+          decoding="async"
+        />
         <div className="editorial-copy">
           <p className="eyebrow">{d.content.localEyebrow}</p>
           <h2>{d.content.localTitle}</h2>
