@@ -112,14 +112,14 @@
   },
   "categories": {
     "montana": {
-      "name": "Trekking & Berge",
+      "name": "Vulkanbesteigungen",
       "title": "Zwischen Vulkanen und Gipfeln",
       "description": "Besteigungen von Misti, Chachani, Ubinas und anderen Bergen um Arequipa."
     },
     "aventura": {
       "name": "Abenteuer",
       "title": "Arequipa anders erleben",
-      "description": "Rafting, Mountainbike, Klettern, Quad und Sandboarding in der Landschaft von Arequipa."
+      "description": "Rafting, Mountainbike, Klettern, Quad, Sandboarding und Trekking in der Landschaft von Arequipa."
     },
     "cultura": {
       "name": "Kultur & Natur",
@@ -141,7 +141,7 @@
         "Technik- und Sicherheitsbriefing vor der Expedition",
         "Campingausrüstung: Zelte und Isomatten",
         "Kochausrüstung",
-        "1 Mittagessen, 1 Abendessen und 1 Frühstück",
+        "1 Abendessen und 1 Frühstück",
         "Steigeisen, Eispickel und Sicherungsseil, wenn die Route es erfordert",
         "Notfallsauerstoff",
         "Erste-Hilfe-Set",
@@ -152,15 +152,14 @@
         "Trekkingstöcke",
         "Rucksack und persönliche Ausrüstung",
         "Zusätzliche Speisen, Getränke und Snacks",
-        "Verleih nicht inbegriffener persönlicher Ausrüstung",
         "Persönliche Ausgaben"
       ],
       "bring": [
         "Bergrucksack mit 60–70 L",
         "Schlafsack für die erwarteten Temperaturen",
-        "Ausreichend Wasser für die gesamte Tour",
+        "5 Liter Wasser pro Person (2 zum Kochen und 3 zum Trinken)",
         "Bergstiefel mit gutem Halt",
-        "Thermo-Schichten und eine warme Jacke",
+        "Thermo-Schichten",
         "Wasser- oder winddichte Jacke",
         "Handschuhe und warme Mütze",
         "Sonnencreme und Sonnenbrille mit UV-Schutz",
@@ -686,10 +685,10 @@
       ],
       "excludes": [],
       "bring": [
-        "Bequeme Wanderkleidung",
+        "Bequeme Kleidung",
         "Wasser und kleiner Rucksack",
         "Sonnenschutz und Sonnenbrille",
-        "Handtuch, Sandalen und Badekleidung oder Wechselkleidung"
+        "Handtuch, Sandalen, Badekleidung und Wechselkleidung"
       ],
       "note": "Tägliche Abfahrten: 08:00, 11:00 und 14:00. Fotos, Videos und Drohnenaufnahmen sind optional und werden während der Tour vereinbart."
     },

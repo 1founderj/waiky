@@ -112,14 +112,14 @@
   },
   "categories": {
     "montana": {
-      "name": "Trekking y montaña",
+      "name": "Ascensos a los volcanes",
       "title": "Entre volcanes y cumbres",
       "description": "Ascensiones al Misti, el Chachani, el Ubinas y otras montañas de Arequipa."
     },
     "aventura": {
       "name": "Aventura",
       "title": "Otra forma de sentir Arequipa",
-      "description": "Rafting, bicicleta, escalada, cuatrimotos y sandboarding en los paisajes de Arequipa."
+      "description": "Rafting, bicicleta, escalada, cuatrimotos, sandboarding y trekking en los paisajes de Arequipa."
     },
     "cultura": {
       "name": "Cultura y naturaleza",
@@ -141,7 +141,7 @@
         "Briefing técnico y de seguridad previo a la expedición",
         "Equipo de campamento: carpas y colchonetas",
         "Equipo de cocina",
-        "1 almuerzo, 1 cena y 1 desayuno",
+        "1 cena y 1 desayuno",
         "Crampones, piolet y cuerda de seguridad cuando la ruta lo requiera",
         "Oxígeno de emergencia",
         "Botiquín de primeros auxilios",
@@ -152,15 +152,14 @@
         "Bastones de trekking",
         "Mochila y equipo personal",
         "Alimentos, bebidas y snacks adicionales",
-        "Alquiler de equipo personal no incluido",
         "Gastos personales"
       ],
       "bring": [
         "Mochila de montaña de 60 a 70 L",
         "Bolsa de dormir adecuada para las temperaturas previstas",
-        "Agua suficiente para toda la salida",
+        "5 litros de agua por persona (2 para cocinar y 3 para su consumo)",
         "Botas de montaña con buena sujeción",
-        "Ropa térmica por capas y casaca de abrigo",
+        "Ropa térmica por capas",
         "Casaca impermeable o cortaviento",
         "Guantes y gorro térmico",
         "Protector solar y lentes de sol con protección UV",
@@ -686,10 +685,10 @@
       ],
       "excludes": [],
       "bring": [
-        "Ropa cómoda para caminar",
+        "Ropa cómoda",
         "Agua y mochila pequeña",
         "Protector solar y lentes de sol",
-        "Toalla, sandalias y ropa de baño o muda"
+        "Toalla, sandalias, ropa de baño y muda de ropa adicional"
       ],
       "note": "Salidas diarias: 8:00, 11:00 y 14:00. Fotos, vídeos y dron son opcionales y se coordinan durante el tour."
     },
@@ -864,7 +863,7 @@
       "note": "El recorrido combina bajada, plano y subida, con altitudes de hasta casi 5.000 m en el traslado. Es posible alquilar mulas si hace falta. Las dos noches son en alojamientos rústicos."
     },
     "campina-arequipa": {
-      "name": "Arequipa campiña",
+      "name": "Campiña Tour",
       "description": "Media jornada por la campiña arequipeña: Yanahuara y sus portales, el mirador del Cristo Blanco, el Molino de Sabandía y las andenerías de Yumina, en bus panorámico y con guía.",
       "itinerary": [
         "Recojo en el hotel o en la oficina y salida en bus panorámico. Primera parada en la fábrica de textiles Michael y su mini zoológico, y paso por el puente Chilina hacia el valle de Carmen Alto, con vista de los tres volcanes.",

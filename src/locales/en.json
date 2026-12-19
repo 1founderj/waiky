@@ -112,14 +112,14 @@
   },
   "categories": {
     "montana": {
-      "name": "Trekking & mountains",
+      "name": "Volcano ascents",
       "title": "Among volcanoes and summits",
       "description": "Ascents to Misti, Chachani, Ubinas and other mountains around Arequipa."
     },
     "aventura": {
       "name": "Adventure",
       "title": "A different side of Arequipa",
-      "description": "Rafting, biking, climbing, quad biking and sandboarding across the Arequipa landscape."
+      "description": "Rafting, biking, climbing, quad biking, sandboarding and trekking across the Arequipa landscape."
     },
     "cultura": {
       "name": "Culture & nature",
@@ -141,7 +141,7 @@
         "Technical and safety briefing before the expedition",
         "Camping equipment: tents and sleeping mats",
         "Cooking equipment",
-        "1 lunch, 1 dinner and 1 breakfast",
+        "1 dinner and 1 breakfast",
         "Crampons, ice axe and safety rope when the route requires them",
         "Emergency oxygen",
         "First-aid kit",
@@ -152,15 +152,14 @@
         "Trekking poles",
         "Backpack and personal equipment",
         "Additional food, drinks and snacks",
-        "Rental of personal equipment not listed as included",
         "Personal expenses"
       ],
       "bring": [
         "60–70 L mountain backpack",
         "Sleeping bag suited to the expected temperatures",
-        "Enough water for the whole trip",
+        "5 litres of water per person (2 for cooking and 3 for drinking)",
         "Mountain boots with good ankle support",
-        "Thermal layers and a warm jacket",
+        "Thermal layers",
         "Waterproof or windproof jacket",
         "Gloves and a warm hat",
         "Sunscreen and UV-protection sunglasses",
@@ -686,10 +685,10 @@
       ],
       "excludes": [],
       "bring": [
-        "Comfortable walking clothes",
+        "Comfortable clothes",
         "Water and a small backpack",
         "Sunscreen and sunglasses",
-        "Towel, sandals and swimwear or a change of clothes"
+        "Towel, sandals, swimwear and a change of clothes"
       ],
       "note": "Daily departures: 08:00, 11:00 and 14:00. Photos, videos and drone footage are optional and arranged during the tour."
     },
