@@ -112,14 +112,14 @@
   },
   "categories": {
     "montana": {
-      "name": "Trekking et montagne",
+      "name": "Ascensions aux volcans",
       "title": "Entre volcans et sommets",
       "description": "Ascensions du Misti, du Chachani, de l’Ubinas et d’autres montagnes autour d’Arequipa."
     },
     "aventura": {
       "name": "Aventure",
       "title": "Vivre Arequipa autrement",
-      "description": "Rafting, VTT, escalade, quad et sandboarding dans les paysages d’Arequipa."
+      "description": "Rafting, VTT, escalade, quad, sandboarding et trekking dans les paysages d’Arequipa."
     },
     "cultura": {
       "name": "Culture et nature",
@@ -141,7 +141,7 @@
         "Briefing technique et de sécurité avant l’expédition",
         "Matériel de campement : tentes et matelas",
         "Matériel de cuisine",
-        "1 déjeuner, 1 dîner et 1 petit-déjeuner",
+        "1 dîner et 1 petit-déjeuner",
         "Crampons, piolet et corde de sécurité lorsque l’itinéraire l’exige",
         "Oxygène d’urgence",
         "Trousse de premiers secours",
@@ -152,15 +152,14 @@
         "Bâtons de trekking",
         "Sac à dos et équipement personnel",
         "Aliments, boissons et en-cas supplémentaires",
-        "Location d’équipement personnel non inclus",
         "Dépenses personnelles"
       ],
       "bring": [
         "Sac à dos de montagne de 60 à 70 L",
         "Sac de couchage adapté aux températures prévues",
-        "Suffisamment d’eau pour toute la sortie",
+        "5 litres d’eau par personne (2 pour la cuisine et 3 pour la consommation)",
         "Chaussures de montagne offrant un bon maintien",
-        "Couches thermiques et veste chaude",
+        "Couches thermiques",
         "Veste imperméable ou coupe-vent",
         "Gants et bonnet chaud",
         "Crème solaire et lunettes de soleil anti-UV",
@@ -686,10 +685,10 @@
       ],
       "excludes": [],
       "bring": [
-        "Vêtements confortables pour marcher",
+        "Vêtements confortables",
         "Eau et petit sac à dos",
         "Crème solaire et lunettes de soleil",
-        "Serviette, sandales et maillot ou vêtements de rechange"
+        "Serviette, sandales, maillot de bain et vêtements de rechange"
       ],
       "note": "Départs quotidiens : 8 h, 11 h et 14 h. Photos, vidéos et drone sont facultatifs et organisés pendant le circuit."
     },

@@ -199,14 +199,14 @@ export const tours: TourRecord[] = [
   },
   {
     id: "colca-trekking-2-dias",
-    category: "cultura",
+    category: "aventura",
     duration: "twoDays",
     difficulty: "demanding",
     price: 250,
   },
   {
     id: "colca-trekking-3-dias",
-    category: "cultura",
+    category: "aventura",
     duration: "threeDays",
     difficulty: "demanding",
     price: 350,
